@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<!-- === ÍNDICE DE MANTENIMIENTO UMBRAL v13 ===
-     Navegación rápida (Ctrl+G en editor / GitHub):
+<!-- === ÍNDICE DE MANTENIMIENTO UMBRAL v12 ===
+       Navegación rápida (Ctrl+G en editor / GitHub):
        L00049 | [CSS] UMBRAL v12: styles/core.css (base v11)
        L02844 | [SVG] Sprite vectorial (src/sprite.svg)
        L02920 | [DOM] Portal de entrada (#entry-portal)
@@ -41,11 +41,11 @@
 <meta name="app-version" content="13.0.0">
 <meta name="evolution" content="SRC">
 <meta name="assessment-status" content="Experimental formative prototype; not validated for personnel selection">
-<meta name="engineering-baseline" content="v13.0">
+<meta name="engineering-baseline" content="RC13.41">
 <title>UMBRAL - Simulador de gestión y evaluación competencial [13.0.0]</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b1220'/><text x='16' y='23' font-family='sans-serif' font-size='18' font-weight='bold' fill='%2338bdf8' text-anchor='middle'>U</text></svg>">
 <style>
-/* === UMBRAL v13: styles/core.css (base v11) === */
+/* === UMBRAL v12: styles/core.css (base v11) === */
 :root {
   --bg-void:#050811;
   --bg-panel:#0b1222;
@@ -19194,6 +19194,194 @@ body.v12-theme-vault8 {
   --v13-surface: rgba(15, 23, 42, 0.68);
   --v13-radius: 4px;
 }
+/* EOF */
+/* --- styles/v13_retrowave_tactical.css --- */
+/* === UMBRAL v13: Retrowave Táctico Disciplinado (legibilidad + presupuesto cromático) === */
+/* 1. Tipografía legible de sistema (conserva --font-mono para telemetría y códigos) */
+:root {
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --v11-font-ui: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Roboto", sans-serif;
+  --v11-font-body: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Roboto", sans-serif;
+  --v13-ui-accent: var(--v13-accent, #38bdf8);
+  --v13-ui-accent-soft: var(--v13-accent-soft, rgba(56, 189, 248, 0.13));
+  --v13-ui-accent-fg: var(--v13-accent-fg, #bae6fd);
+  --v13-ui-border: var(--v13-border, rgba(56, 189, 248, 0.30));
+  --v13-slate-bg: #080d18;
+  --v13-slate-panel: #0c1322;
+  --v13-slate-card: #10192b;
+  --v13-slate-elev: #152138;
+  --v13-line: rgba(148, 163, 184, 0.16);
+  --v13-line-strong: rgba(148, 163, 184, 0.28);
+  --v13-ink-hi: #f1f5fb;
+  --v13-ink-mid: #c5d1e3;
+  --v13-ink-low: #8b9bb5;
+}
+/* Mantener cada tema activo sincronizado con --v13-ui-accent */
+body[class*="v12-theme-"] {
+  --v13-ui-accent: var(--v13-accent, #38bdf8);
+  --v13-ui-accent-soft: var(--v13-accent-soft, rgba(56, 189, 248, 0.13));
+  --v13-ui-accent-fg: var(--v13-accent-fg, #e2e8f0);
+  --v13-ui-border: var(--v13-border, rgba(56, 189, 248, 0.30));
+}
+html, body { font-family: var(--font-sans); text-rendering: optimizeLegibility; }
+/* 2. Selector de simulaciones: reposo sobrio, neón propio al pasar el ratón o enfocar */
+#v11-sim-modal .v11-sim-card {
+  background: #0d1424;
+  border: 1px solid var(--v13-line);
+  border-left: 3px solid rgba(148, 163, 184, 0.34);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  padding: 13px 14px;
+  gap: 5px;
+}
+#v11-sim-modal[data-mode="selection"] .v11-sim-card { border-left-color: rgba(56, 189, 248, 0.42); }
+#v11-sim-modal[data-mode="training"] .v11-sim-card { border-left-color: rgba(232, 121, 249, 0.42); }
+#v11-sim-modal .v11-sim-code { color: #cbd5e1; letter-spacing: 0.04em; transition: color 0.15s ease, text-shadow 0.15s ease; }
+#v11-sim-modal .v11-sim-name { color: var(--v13-ink-hi); font-size: 0.94rem; }
+#v11-sim-modal .v11-sim-sector { color: var(--v13-ink-low); font-size: 0.75rem; }
+#v11-sim-modal .v11-sim-desc { color: var(--v13-ink-mid); font-size: 0.81rem; line-height: 1.44; }
+#v11-sim-modal .v11-sim-card:hover,
+#v11-sim-modal .v11-sim-card:focus-visible {
+  background: #121c33;
+  border-color: var(--card-accent, #38bdf8);
+  border-left-color: var(--card-accent, #38bdf8);
+  box-shadow: 0 0 0 1px var(--card-accent, #38bdf8), 0 0 18px rgba(0, 0, 0, 0.45);
+}
+#v11-sim-modal .v11-sim-card:hover .v11-sim-code,
+#v11-sim-modal .v11-sim-card:focus-visible .v11-sim-code { color: var(--card-accent, #e2e8f0); }
+/* 3. Cabecera HUD: un único color protagonista (--v13-ui-accent) y menos bloques chillones */
+.app-shell > header {
+  background: linear-gradient(180deg, #0b1120 0%, #080d18 100%);
+  border-bottom: 1px solid var(--v13-line);
+  box-shadow: inset 0 -1px 0 var(--v13-ui-accent-soft);
+}
+.brand-emblem {
+  background: var(--v13-ui-accent-soft);
+  color: var(--v13-ui-accent-fg);
+  border: 1px solid var(--v13-ui-border);
+  box-shadow: 0 0 12px var(--v13-ui-accent-soft);
+  text-shadow: none;
+}
+.brand-sub { color: var(--v13-ink-low); }
+.brand-sub strong,
+#hud-method { color: var(--v13-ui-accent-fg); font-weight: 600; }
+/* KPIs ocultos en modo Selección: discretos en grafito (sin 4 bloques ámbar chillones) */
+#kpi-real .kpi-card { background: rgba(10, 15, 28, 0.78); border: 1px solid var(--v13-line); box-shadow: none; }
+#kpi-real .kpi-top { color: var(--v13-ink-low); }
+#kpi-real .kpi-top span:last-child { opacity: 0.45; filter: grayscale(0.85); }
+#kpi-real .kpi-locked { color: #6b7c97; font-size: 0.64rem; letter-spacing: 0.05em; background: transparent; border: none; }
+/* KPIs visibles en Entrenamiento: acento limpio sin saturación */
+#kpi-train .kpi-card { background: rgba(10, 15, 28, 0.84); border: 1px solid var(--v13-line); }
+#kpi-train .kpi-fill { background: var(--v13-ui-accent); }
+/* Botonera secundaria del HUD: estilo táctico fantasma para dar aire al reloj */
+.hud-right .hud-btn,
+.hud-right .reading-tools,
+.hud-right .timing-mode-badge { background: rgba(14, 21, 38, 0.72); border: 1px solid var(--v13-line); color: var(--v13-ink-mid); box-shadow: none; }
+.hud-right .hud-btn:hover:not(:disabled) { background: var(--v13-slate-elev); border-color: var(--v13-ui-border); color: var(--v13-ink-hi); }
+.hud-right .vault-pill { background: rgba(10, 15, 28, 0.85); border: 1px solid var(--v13-line); }
+.hud-right .vault-pill span { color: var(--v13-ink-low); }
+.hud-right .vault-pill strong { color: var(--v13-ink-hi); }
+.clock-display { background: #060a14; color: var(--v13-ink-hi); border: 1px solid var(--v13-ui-border); box-shadow: inset 0 0 12px var(--v13-ui-accent-soft); }
+/* 4. Barra lateral izquierda: apagar las 6 falsas alarmas rojas y alinear acento */
+.nav-rail { background: #080d18; border-right: 1px solid var(--v13-line); }
+.nav-item { color: var(--v13-ink-mid); border: 1px solid transparent; border-left: 2px solid transparent; border-radius: 6px; }
+.nav-item:hover { background: rgba(255, 255, 255, 0.04); color: var(--v13-ink-hi); }
+.nav-item.active { background: var(--v13-ui-accent-soft); color: var(--v13-ink-hi); border-color: var(--v13-ui-border); border-left: 3px solid var(--v13-ui-accent); }
+.nav-rail .pill-count { background: rgba(148, 163, 184, 0.12); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.22); font-weight: 600; }
+.nav-item.active .pill-count { background: rgba(5, 8, 17, 0.65); color: var(--v13-ui-accent-fg); border-color: var(--v13-ui-border); }
+.nav-rail .pill-ok { background: rgba(74, 222, 128, 0.12); color: #86efac; border: 1px solid rgba(74, 222, 128, 0.30); font-weight: 600; }
+.nav-rail .role-tag { background: rgba(148, 163, 184, 0.10); color: var(--v13-ink-low); border: 1px solid var(--v13-line); }
+.ascii-radar { background: #070b14; border: 1px solid var(--v13-line); color: var(--v13-ink-mid); }
+.ascii-radar .monitor-title { color: var(--v13-ink-low); }
+#core-progress-stroke { stroke: var(--v13-ui-accent); }
+/* Lista de pendientes sin "cajas dentro de cajas" */
+.v11-pending-checklist { background: transparent; border: none; border-top: 1px solid var(--v13-line); border-radius: 0; padding: 8px 2px 4px; gap: 3px; }
+.v11-pend-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 4px 6px;
+  color: var(--v13-ink-low);
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+.v11-pend-btn:hover,
+.v11-pend-btn:focus-visible { background: rgba(255, 255, 255, 0.04); border-color: var(--v13-ui-border); color: var(--v13-ink-hi); }
+/* Botón FINALIZAR: retrowave controlado con el acento del escenario */
+.btn-finish {
+  background: var(--v13-ui-accent-soft);
+  color: var(--v13-ui-accent-fg);
+  border: 1px solid var(--v13-ui-accent);
+  box-shadow: 0 0 14px var(--v13-ui-accent-soft);
+  letter-spacing: 0.08em;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
+}
+.btn-finish:hover,
+.btn-finish:focus-visible { background: var(--v13-ui-accent); color: #050811; box-shadow: 0 0 18px var(--v13-ui-border); filter: none; }
+/* 5. Bandeja de comunicaciones: jerarquía tipográfica clara y menos ruido de etiquetas */
+.inbox-list-col { background: var(--v13-slate-panel); border-right: 1px solid var(--v13-line); }
+.col-header { border-bottom: 1px solid var(--v13-line); color: var(--v13-ink-low); }
+#mail-list button.mail-row { background: rgba(15, 23, 42, 0.42); border: 1px solid var(--v13-line); border-left: 3px solid transparent; border-radius: 7px; }
+#mail-list button.mail-row:hover { background: rgba(21, 33, 56, 0.72); border-color: var(--v13-line-strong); }
+#mail-list button.mail-row.active {
+  background: var(--v13-surface, rgba(20, 30, 52, 0.85));
+  border-color: var(--v13-ui-border);
+  border-left: 3px solid var(--v13-ui-accent);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+.mail-row-top { color: #9cb0cc; font-size: 0.74rem; }
+.mail-row-subj { color: var(--v13-ink-hi); font-size: 0.88rem; line-height: 1.4; }
+#mail-list .role-tag { background: rgba(148, 163, 184, 0.08); color: #9fb2cc; border: 1px solid rgba(148, 163, 184, 0.22); }
+/* Etiquetas semánticas de prioridad: legibles y contenidas (rojo/ámbar solo donde importa) */
+.prio-CRITICA,
+.tag-crit,
+.badge-crit { background: rgba(244, 63, 94, 0.14); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.36); }
+.prio-ALTA,
+.tag-high,
+.badge-high { background: rgba(245, 158, 11, 0.13); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.34); }
+/* 6. Panel lector y tarjetas de opción: máxima legibilidad sobre retrowave oscuro */
+.mail-reader-col { background: var(--v13-slate-bg); }
+.vc-hps { background: var(--v13-ui-accent-soft); color: var(--v13-ui-accent-fg); border: 1px solid var(--v13-ui-border); }
+.mail-body-card {
+  background: var(--v13-slate-panel);
+  border: 1px solid var(--v13-line-strong);
+  border-top: 2px solid var(--v13-ui-border);
+  padding: 18px 22px;
+  font-size: 0.96rem;
+  line-height: 1.66;
+  color: var(--v13-ink-hi);
+}
+.mail-body-card p { max-width: 74ch; }
+.opt-header { color: var(--v13-ink-low); letter-spacing: 0.06em; }
+.opt-stack { gap: 10px; }
+.opt-card {
+  background: var(--v13-slate-card);
+  border: 1px solid var(--v13-line);
+  border-radius: 8px;
+  padding: 13px 16px;
+  font-size: 0.93rem;
+  line-height: 1.54;
+  color: #e9f0fa;
+  align-items: center;
+}
+.opt-card:hover,
+.opt-card:focus-visible { background: var(--v13-slate-elev); border-color: var(--v13-ui-accent); box-shadow: 0 0 0 1px var(--v13-ui-border), 0 4px 16px rgba(0, 0, 0, 0.32); }
+.opt-key { color: var(--v13-ui-accent-fg); background: rgba(5, 8, 17, 0.85); border: 1px solid var(--v13-ui-border); font-size: 0.82rem; padding: 3px 8px; }
+/* 7. Pestañas de documentación alineadas al tema activo */
+.doc-tab { background: var(--v13-slate-card); border: 1px solid var(--v13-line); }
+.doc-tab.active { border-color: var(--v13-ui-accent); background: var(--v13-slate-elev); box-shadow: inset 3px 0 0 var(--v13-ui-accent); }
+/* === 8. AJUSTE FINO v13.1 === */
+#v11-sim-modal .v11-sim-card[data-scenario-id="aster7"]{--card-accent:#4ade80}
+#v11-sim-modal[data-mode] .v11-sim-card{border-left:3px solid var(--card-accent,#38bdf8);border-left-color:color-mix(in srgb,var(--card-accent,#38bdf8) 82%,#0d1424);background:linear-gradient(90deg,color-mix(in srgb,var(--card-accent,#38bdf8) 7%,#0d1424) 0%,#0d1424 36%)}
+#v11-sim-modal[data-mode] .v11-sim-code{color:var(--card-accent,#93c5fd);display:inline-flex;align-items:center;gap:6px}
+#v11-sim-modal[data-mode] .v11-sim-code::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--card-accent,#38bdf8);box-shadow:0 0 6px var(--card-accent,#38bdf8);flex-shrink:0}
+#v11-sim-modal[data-mode] .v11-sim-card:hover,#v11-sim-modal[data-mode] .v11-sim-card:focus-visible{border-color:var(--card-accent,#38bdf8);border-left-color:var(--card-accent,#38bdf8);background:linear-gradient(90deg,color-mix(in srgb,var(--card-accent,#38bdf8) 14%,#121c33) 0%,#121c33 44%)}
+#kpi-real .kpi-locked{font-size:.58rem;letter-spacing:.02em;white-space:nowrap}
+.nav-rail .nav-item .ui-icon{stroke:var(--v13-ink-low);color:var(--v13-ink-low);transition:stroke .15s ease,color .15s ease}
+.nav-rail .nav-item:hover .ui-icon{stroke:var(--v13-ink-hi);color:var(--v13-ink-hi)}
+.nav-rail .nav-item.active .ui-icon{stroke:var(--v13-ui-accent);color:var(--v13-ui-accent)}
+.ascii-radar .ui-icon{stroke:var(--v13-ui-accent-fg);color:var(--v13-ui-accent-fg)}
+.control-room-intro{border-color:var(--v13-line-strong);background:linear-gradient(180deg,rgba(14,21,38,.82),rgba(8,13,24,.92))}
+.control-room-intro .intro-kicker{color:var(--v13-ui-accent-fg)}
+.control-room-intro .scene-vector,.control-room-intro .scene-vector path,.control-room-intro .scene-vector rect,.control-room-intro .scene-vector circle{stroke:var(--v13-ui-accent);color:var(--v13-ui-accent)}
 /* EOF */
 </style>
 </body>

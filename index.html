@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- === ÍNDICE DE MANTENIMIENTO UMBRAL v13 ===
-       Navegación rápida (Ctrl+G en editor / GitHub):
+     Navegación rápida (Ctrl+G en editor / GitHub):
        L00049 | [CSS] UMBRAL v13: styles/core.css (base v11)
        L02563 | [SVG] Sprite vectorial (src/sprite.svg)
        L02639 | [DOM] Portal de entrada (#entry-portal)
@@ -23,16 +23,16 @@
        L14809 | [JS ] UMBRAL v13 LOTE 6: scenarios/muthur6/branch_b.js
        L14865 | [JS ] UMBRAL v13: ui_shell.js (adaptadores, riesgos, UmbralCommands y arranque)
        L15725 | [JS ] UMBRAL v13 LOTE 1: ModalManager (<dialog>) y HistoryRouter
-       L16042 | [JS ] UMBRAL v13: engine/portal_helpers.js
-       L16056 | [CSS] UMBRAL v13: styles/portal.css (portal y contratos v11)
-       L16247 | [CSS] UMBRAL v13 LOTE 1: <dialog.v12-native-dialog> (Top Layer Firefox/Chromium)
-       L16365 | [JS ] UMBRAL v13: engine/v11_core.js (umbral-v11-core)
-       L17519 | [JS ] UMBRAL v13: engine/modules_core.js (umbral-v11-gantt)
-       L17975 | [CSS] UMBRAL v13: styles/v11_base.css (umbral-v11-style)
-       L18738 | [CSS] UMBRAL v13 LOTE 2: Aireado mínimo conservador sobre UX v11
-       L18813 | [CSS] UMBRAL v13 LOTE 3: Motor de aventura (Actos, Facts, SvgStage, Inventario y Diálogos)
-       L19028 | [CSS] UMBRAL v13 LOTE 5: Tema corporativo BID-1 (v13 tokens)
-       L19106 | [CSS] UMBRAL v13 LOTE 6: Tema CRT fósforo verde MUTHUR-6 (v13 tokens)
+       L16048 | [JS ] UMBRAL v13: engine/portal_helpers.js
+       L16062 | [CSS] UMBRAL v13: styles/portal.css (portal y contratos v11)
+       L16253 | [CSS] UMBRAL v13 LOTE 1: <dialog.v12-native-dialog> (Top Layer Firefox/Chromium)
+       L16371 | [JS ] UMBRAL v13: engine/v11_core.js (umbral-v11-core)
+       L17525 | [JS ] UMBRAL v13: engine/modules_core.js (umbral-v11-gantt)
+       L17981 | [CSS] UMBRAL v13: styles/v11_base.css (umbral-v11-style)
+       L18744 | [CSS] UMBRAL v13 LOTE 2: Aireado mínimo conservador sobre UX v11
+       L18819 | [CSS] UMBRAL v13 LOTE 3: Motor de aventura (Actos, Facts, SvgStage, Inventario y Diálogos)
+       L19034 | [CSS] UMBRAL v13 LOTE 5: Tema corporativo BID-1 (v13 tokens)
+       L19112 | [CSS] UMBRAL v13 LOTE 6: Tema CRT fósforo verde MUTHUR-6 (v13 tokens)
      === FIN DEL ÍNDICE === -->
 <html lang="es" data-text-size="medium" data-theme="dark" data-surface="inbox" data-reduce-motion="false">
 <head>
@@ -41,6 +41,7 @@
 <meta name="app-version" content="13.0.0">
 <meta name="evolution" content="SRC">
 <meta name="assessment-status" content="Experimental formative prototype; not validated for personnel selection">
+<meta name="engineering-baseline" content="v13.0">
 <title>UMBRAL - Simulador de gestión y evaluación competencial [13.0.0]</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b1220'/><text x='16' y='23' font-family='sans-serif' font-size='18' font-weight='bold' fill='%2338bdf8' text-anchor='middle'>U</text></svg>">
 <style>
@@ -15969,7 +15970,13 @@ const HistoryRouter = (() => {
     wrapGlobal('v11OpenHelp', () => push({ surface: UMBRALMode.current, modal: 'help-modal', scenarioId: state?.scenarioId || null }));
     wrapGlobal('v11OpenTrainingMetrics', () => push({ surface: 'portal', modal: 'metrics-modal', scenarioId: null }));
     wrapGlobal('v11OpenPrologue', args => push({ surface: 'prologue', modal: 'prologue', scenarioId: args[0] || null }));
-    wrapGlobal('launchScenario', args => push({ surface: 'game', modal: null, scenarioId: args[0] || state?.scenarioId || null }));
+    wrapGlobal('launchScenario', args => {
+  const sid = args[0] || (typeof state !== 'undefined' ? state?.scenarioId : null) || null;
+  if (!sid) return;
+  const def = typeof scenarioDefinition === 'function' ? scenarioDefinition(sid) : null;
+  if (!def) return;
+  push({ surface: 'game', modal: null, scenarioId: sid });
+});
     wrapGlobal('launchDual', () => push({ surface: 'dual', modal: null, scenarioId: null }));
     wrapGlobal('launchProfile', () => push({ surface: 'profile', modal: null, scenarioId: null }));
     wrapGlobal('startSelectionFlow', () => push({ surface: 'profile', modal: null, scenarioId: null }));

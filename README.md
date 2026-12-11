@@ -26,7 +26,8 @@ Al terminar, revisa el informe. Guarda el TXT o activa «Detalle técnico opcion
 
 Para explorar la revisión sin completar una partida, abre «Ver demo ficha de entrevista (2 perfiles)». En «Comparativa de terna (JSON)» puedes cargar la demo o importar expedientes compatibles. Revisa el escenario, la modalidad temporal y la cobertura antes de comparar.
 Escenarios y portal
-# Escenario Trabajo que propone #
+# Escenario de Trabajo que propone
+
 ASTER-7 Coordinar un programa tecnológico bajo presión operativa.
 
 GDP-5 Dirigir un proyecto con dependencias, recursos limitados y cambios de alcance.
@@ -87,5 +88,5 @@ Al abrir una incidencia, indica el archivo, el navegador, el escenario, la modal
 
 # Licencia y autoría
 GNU General Public License.
-Autor: Manuel Hernández González. Para citar el artefacto, indica el nombre del proyecto, la versión documentada y el fichero utilizado.
+Autor: Manuel Hernández. Para citar el artefacto, indica el nombre del proyecto, la versión documentada y el fichero utilizado.
 UMBRAL está diseñado y dirigido por su autor. Concepto, arte, estructura, árbol de decisiones, módulos y contenido son suyos. La implementación de código se ha realizado con asistencia de IA generativa bajo su dirección supervisión y revisión. El autor es responsable del resultado.

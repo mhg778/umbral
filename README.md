@@ -28,13 +28,25 @@ Para explorar la revisión sin completar una partida, abre «Ver demo ficha de e
 Escenarios y portal
 # Escenario Trabajo que propone #
 ASTER-7 Coordinar un programa tecnológico bajo presión operativa.
+
 GDP-5 Dirigir un proyecto con dependencias, recursos limitados y cambios de alcance.
+
 LOGISER-3 Coordinar capacidad, ventanas de transporte y flujo logístico.
+
 QUIRO-7 Mantener la continuidad hospitalaria durante una transición de sistemas.ENDER-11Priorizar la respuesta y la recuperación ante información cambiante.
+
 GRID-10 Modernizar una red energética sin agotar su reserva operativa.
+
 MUTHUR-6 Gobernar la automatización sin perder supervisión ni responsabilidad.VAULT-8Transformar servicios bancarios sin perder continuidad ni control.
-FORGE-2 Industrializar un producto sin desplazar el problema a otro punto de la línea.HYDRO-4Gestionar intervenciones en una red hídrica y sus efectos aguas abajo.APOLO-9Defender una configuración aeronáutica con evidencias de integración y ensayo.
+
+FORGE-2 Industrializar un producto sin desplazar el problema a otro punto de la línea.
+
+HYDRO-4 Gestionar intervenciones en una red hídrica y sus efectos aguas abajo.
+
+APOLO-9 Defender una configuración aeronáutica con evidencias de integración y ensayo.
+
 BID-1 Preparar y defender una oferta tecnológica con límites de autoridad, coste y plazo.
+
 
 El modo de selección corporativo deja a mano GDP-5, BID-1 y Perfil. El botón «Mostrar otros 10 escenarios sectoriales» recupera el resto del catálogo. CONTRAS3 es una herramienta de revisión, no una simulación adicional.
 

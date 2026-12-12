@@ -51,8 +51,10 @@ BID-1 Preparar y defender una oferta tecnológica con límites de autoridad, cos
 
 El modo de selección corporativo deja a mano GDP-5, BID-1 y Perfil. El botón «Mostrar otros 10 escenarios sectoriales» recupera el resto del catálogo. CONTRAS3 es una herramienta de revisión, no una simulación adicional.
 
-Las simulaciones conservan la bandeja, la documentación, la planificación, los avisos, las crisis y el cierre según el escenario. ASTER-7 incluye la batería DELTA y GDP-5 trabaja dependencias y prioridades con PERT. Las modalidades generales son estándar (25 minutos) y ampliada (50 minutos); el motor contempla también turnos de 20 y 40 minutos para selección. No compares directamente puntuaciones obtenidas bajo condiciones distintas.
-BID-1: licitación y defensa de propuesta
+Las simulaciones conservan la bandeja, la documentación, la planificación, los avisos, las crisis y el cierre según el escenario. ASTER-7 incluye la batería DELTA y GDP-5 trabaja dependencias y prioridades con PERT. 
+Las modalidades generales son estándar (25 minutos) y ampliada (50 minutos); el motor contempla también turnos de 20 y 40 minutos para selección. No compares directamente puntuaciones obtenidas bajo condiciones distintas.
+
+# BID-1: licitación y defensa de propuesta
 BID-1 plantea un encargo de preventa en el que no basta con ajustar el precio: hay que justificar qué se ofrece, qué queda condicionado y quién puede comprometer a la organización. El escenario reúne seis documentos, veinte correos base, variantes causales, avisos, crisis, retos y dos respuestas abiertas. Algunas decisiones piden elegir la alternativa más adecuada y la menos adecuada; otras producen consecuencias que aparecen más adelante.
 
 El banco de riesgos permite registrar responsable, disparador, prevención y contingencia. También distingue la reserva de contingencia de la reserva de gestión y muestra la sensibilidad del coste a varios factores. Las respuestas abiertas permiten revisar cómo se defiende un compromiso, más allá de la opción marcada.
@@ -76,6 +78,7 @@ El autoguardado utiliza el almacenamiento local del navegador. Abre el mismo arc
 La comparativa lee los JSON en memoria local. La aplicación no envía los resultados a un servidor de evaluación. Revisa los archivos antes de compartirlos: pueden contener texto libre, decisiones, tiempos y otros datos que permitan reconocer a una persona. Los avisos de pegado, cambio de pestaña o respuesta rápida son información de contexto, no pruebas de engaño.
 
 # Controles y mantenimiento
+
 Usa los controles de pausa, teclado, lectura y movimiento reducido cuando proceda. Atiende también a la señal visual de los avisos si no puedes utilizar audio. Antes de una demostración, comprueba la interfaz, los avisos y la impresión en el navegador que vayas a utilizar.
 
 El HTML incluye comprobaciones internas del registro de escenarios, de CONTRAS3 y de reglas editoriales. Complementan las pruebas de recorrido; no certifican que todos los guardados sean compatibles, que todas las salidas nativas de impresión funcionen ni que las puntuaciones sean válidas para selección.
@@ -87,6 +90,8 @@ El archivo documentado es index.html. La etiqueta de producto es v10, aunque est
 Al abrir una incidencia, indica el archivo, el navegador, el escenario, la modalidad, los pasos y el resultado esperado. Adjunta una captura o una exportación sin datos identificables si ayuda a reproducir el fallo. Si propones cambiar una opción, una penalización o una dimensión, explica qué problema resuelve y cómo se comprobará.
 
 # Licencia y autoría
+
 GNU General Public License.
 Autor: Manuel Hernández. Para citar el artefacto, indica el nombre del proyecto, la versión documentada y el fichero utilizado.
+
 UMBRAL está diseñado y dirigido por su autor. Concepto, arte, estructura, árbol de decisiones, módulos y contenido son suyos. La implementación de código se ha realizado con asistencia de IA generativa bajo su dirección supervisión y revisión. El autor es responsable del resultado.

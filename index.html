@@ -1,85 +1,91 @@
 <!DOCTYPE html>
 <!-- === ÍNDICE DE MANTENIMIENTO UMBRAL v13 ===
      Navegación rápida (Ctrl+G en editor / GitHub):
-       L00096 | [CSS] UMBRAL v13: styles/core.css (estilos base)
-       L02217 | [SVG] Sprite vectorial (src/sprite.svg)
-       L02294 | [DOM] Portal de entrada (#entry-portal)
-       L02444 | [CSS] UMBRAL v13: styles/modules.css (módulos operativos)
-       L02574 | [DOM] Interfaz de simulación (.app-shell)
-       L02951 | [JS ] UMBRAL v13: state_clock.js (preámbulo, relojes, estado, alertas y exportación base)
-       L03369 | [JS ] UMBRAL v13: MusicEngine sin Base64 (delegado a CountdownSynth)
-       L07525 | [JS ] UMBRAL v13: engine/countdown_synth.js (Micro-sintetizador Web Audio 3 capas)
-       L07697 | [JS ] UMBRAL v13 · shared_assets.js (Activos vivos DOCs/WBS/PertCore/Retos/Setup)
-       L07701 | [JS ] UMBRAL v13: shared_assets.js (catálogos y definiciones de los 12 escenarios base)
-       L09795 | [JS ] UMBRAL v13: trace_contrast.js (sesión, DualContrast 3.0, cohortes y autosave)
-       L12890 | [JS ] UMBRAL v13 · engine/sector_challenges.js (Retos sectoriales propios: MUTHUR-6, LOGISER-3, QUIRO-7, GRID-10)
-       L13047 | [JS ] UMBRAL v13: regression_gates.js (puertas de regresión y verificación)
-       L13377 | [JS ] UMBRAL v13: branchEquivalenceLint + adventureSmokeTest
-       L13675 | [JS ] UMBRAL v13: engine/adventure_core.js (ActDirector, SvgStage, Inventory, Dialogue)
-       L14556 | [JS ] UMBRAL v13: AdventureSummary (Contraste 3.0 / TXT / JSON / A4)
-       L14608 | [JS ] UMBRAL v13 OLEADA 5: scenarios/apolo9/meta.js
-       L14615 | [JS ] UMBRAL v13 OLEADA 5: scenarios/apolo9/branch_a.js
-       L14622 | [JS ] UMBRAL v13 OLEADA 5: scenarios/apolo9/branch_b.js
-       L14636 | [JS ] UMBRAL v13 OLEADA 5: scenarios/aster7/meta.js
-       L14643 | [JS ] UMBRAL v13 OLEADA 5: scenarios/aster7/branch_a.js
-       L14650 | [JS ] UMBRAL v13 OLEADA 5: scenarios/aster7/branch_b.js
-       L14664 | [JS ] UMBRAL v13: scenarios/bid1/meta.js
-       L14671 | [JS ] UMBRAL v13: scenarios/bid1/branch_a.js
-       L14678 | [JS ] UMBRAL v13: scenarios/bid1/branch_b.js
-       L14696 | [JS ] UMBRAL v13 OLEADA 4: scenarios/ender11/meta.js
-       L14703 | [JS ] UMBRAL v13 OLEADA 4: scenarios/ender11/branch_a.js
-       L14710 | [JS ] UMBRAL v13 OLEADA 4: scenarios/ender11/branch_b.js
-       L14724 | [JS ] UMBRAL v13 OLEADA 2: scenarios/forge2/meta.js
-       L14731 | [JS ] UMBRAL v13 OLEADA 2: scenarios/forge2/branch_a.js
-       L14738 | [JS ] UMBRAL v13 OLEADA 2: scenarios/forge2/branch_b.js
-       L14752 | [JS ] UMBRAL v13 OLEADA 1: scenarios/gdp5/meta.js
-       L14759 | [JS ] UMBRAL v13 OLEADA 1: scenarios/gdp5/branch_a.js
-       L14766 | [JS ] UMBRAL v13 OLEADA 1: scenarios/gdp5/branch_b.js
-       L14780 | [JS ] UMBRAL v13 OLEADA 4: scenarios/grid10/meta.js
-       L14787 | [JS ] UMBRAL v13 OLEADA 4: scenarios/grid10/branch_a.js
-       L14794 | [JS ] UMBRAL v13 OLEADA 4: scenarios/grid10/branch_b.js
-       L14808 | [JS ] UMBRAL v13 OLEADA 3: scenarios/hydro4/meta.js
-       L14815 | [JS ] UMBRAL v13 OLEADA 3: scenarios/hydro4/branch_a.js
-       L14822 | [JS ] UMBRAL v13 OLEADA 3: scenarios/hydro4/branch_b.js
-       L14836 | [JS ] UMBRAL v13 OLEADA 2: scenarios/logiser3/meta.js
-       L14843 | [JS ] UMBRAL v13 OLEADA 2: scenarios/logiser3/branch_a.js
-       L14850 | [JS ] UMBRAL v13 OLEADA 2: scenarios/logiser3/branch_b.js
-       L14864 | [JS ] UMBRAL v13: scenarios/muthur6/meta.js
-       L14871 | [JS ] UMBRAL v13: scenarios/muthur6/branch_a.js
-       L14878 | [JS ] UMBRAL v13: scenarios/muthur6/branch_b.js
-       L14896 | [JS ] UMBRAL v13 OLEADA 3: scenarios/quiro7/meta.js
-       L14903 | [JS ] UMBRAL v13 OLEADA 3: scenarios/quiro7/branch_a.js
-       L14910 | [JS ] UMBRAL v13 OLEADA 3: scenarios/quiro7/branch_b.js
-       L14924 | [JS ] UMBRAL v13 OLEADA 1: scenarios/vault8/meta.js
-       L14931 | [JS ] UMBRAL v13 OLEADA 1: scenarios/vault8/branch_a.js
-       L14938 | [JS ] UMBRAL v13 OLEADA 1: scenarios/vault8/branch_b.js
-       L14952 | [JS ] UMBRAL v13: ui_shell.js (adaptadores, riesgos, UmbralCommands y arranque)
-       L15822 | [JS ] UMBRAL v13: ModalManager (<dialog>) y HistoryRouter
-       L16154 | [JS ] UMBRAL v13: engine/portal_helpers.js
-       L16168 | [CSS] UMBRAL v13: styles/portal.css (portal y contratos)
-       L16284 | [CSS] UMBRAL v13: <dialog.v12-native-dialog> (Top Layer nativo)
-       L16426 | [JS ] UMBRAL v13: engine/v11_core.js (portal, modales y navegación)
-       L17870 | [JS ] UMBRAL v13: engine/modules_core.js (Mesa de cronograma Gantt)
-       L18326 | [CSS] UMBRAL v13: styles/v11_base.css (portal, modales y cronograma)
-       L19110 | [CSS] UMBRAL v13: Aireado mínimo conservador
-       L19183 | [CSS] UMBRAL v13: Motor de aventura (Actos, Facts, SvgStage, Inventario y Diálogos)
-       L19337 | [CSS] UMBRAL v13 LOTE 1.2: Tokens temáticos unificados + selector de rama
-       L19377 | [CSS] UMBRAL v13 OLEADA 5: Tema aeronáutico APOLO-9 (tokens --v13-*)
-       L19390 | [CSS] UMBRAL v13 OLEADA 5: Tema defensa ASTER-7 (tokens --v13-*)
-       L19403 | [CSS] UMBRAL v13: Tema corporativo BID-1
-       L19416 | [CSS] UMBRAL v13 OLEADA 4: Tema cibercrisis ENDER-11 (tokens --v13-*)
-       L19429 | [CSS] UMBRAL v13 OLEADA 2: Tema industrial FORGE-2 (tokens --v13-*)
-       L19442 | [CSS] UMBRAL v13 OLEADA 1: Tema ingeniería híbrida GDP-5 (tokens --v13-*)
-       L19455 | [CSS] UMBRAL v13 OLEADA 4: Tema eléctrico GRID-10 (tokens --v13-*)
-       L19468 | [CSS] UMBRAL v13 OLEADA 3: Tema hidráulico HYDRO-4 (tokens --v13-*)
-       L19481 | [CSS] UMBRAL v13 OLEADA 2: Tema cadena de frío LOGISER-3 (tokens --v13-*)
-       L19494 | [CSS] UMBRAL v13: Tema CRT fósforo verde MUTHUR-6
-       L19510 | [CSS] UMBRAL v13 OLEADA 3: Tema clínico QUIRO-7 (tokens --v13-*)
-       L19523 | [CSS] UMBRAL v13 OLEADA 1: Tema bancario VAULT-8 (tokens --v13-*)
-       L19536 | [CSS] UMBRAL v13: Retrowave Táctico Disciplinado (legibilidad + presupuesto cromático)
-       L20409 | [CSS] UMBRAL v13: Avatares Tacticos CRT Vectoriales (5M + 6H + Androide + Sistemas)
-       L20437 | [CSS] UMBRAL v13: Tema claro Cyber-Pastel
-       L20553 | [CSS] UMBRAL v13: Avatares Vectoriales en Tema Claro Cyber-Pastel
+       L00102 | [CSS] UMBRAL v13: styles/core.css (estilos base)
+       L02223 | [SVG] Sprite vectorial (src/sprite.svg)
+       L02300 | [DOM] Portal de entrada (#entry-portal)
+       L02450 | [CSS] UMBRAL v13: styles/modules.css (módulos operativos)
+       L02580 | [DOM] Interfaz de simulación (.app-shell)
+       L02957 | [JS ] UMBRAL v13: state_clock.js (preámbulo, relojes, estado, alertas y exportación base)
+       L03611 | [JS ] UMBRAL v13: MusicEngine sin Base64 (delegado a CountdownSynth)
+       L07773 | [JS ] UMBRAL v13: engine/countdown_synth.js (Micro-sintetizador Web Audio 3 capas)
+       L07945 | [JS ] UMBRAL v13 · shared_assets.js (Activos vivos DOCs/WBS/PertCore/Retos/Setup)
+       L07949 | [JS ] UMBRAL v13: shared_assets.js (catálogos y definiciones de los 12 escenarios base)
+       L10043 | [JS ] UMBRAL v13: trace_contrast.js (sesión, DualContrast 3.0, cohortes y autosave)
+       L13147 | [JS ] UMBRAL v13 · engine/sector_challenges.js (Retos sectoriales propios: MUTHUR-6, LOGISER-3, QUIRO-7, GRID-10)
+       L13304 | [JS ] UMBRAL v13: regression_gates.js (puertas de regresión y verificación)
+       L13634 | [JS ] UMBRAL v13: branchEquivalenceLint + adventureSmokeTest
+       L13932 | [JS ] UMBRAL v13: engine/adventure_core.js (ActDirector, SvgStage, Inventory, Dialogue)
+       L14813 | [JS ] UMBRAL v13: AdventureSummary (Contraste 3.0 / TXT / JSON / A4)
+       L14865 | [JS ] UMBRAL v13 OLEADA 5: scenarios/apolo9/meta.js
+       L14872 | [JS ] UMBRAL v13 OLEADA 5: scenarios/apolo9/branch_a.js
+       L14879 | [JS ] UMBRAL v13 OLEADA 5: scenarios/apolo9/branch_b.js
+       L14893 | [JS ] UMBRAL v13 OLEADA 5: scenarios/aster7/meta.js
+       L14900 | [JS ] UMBRAL v13 OLEADA 5: scenarios/aster7/branch_a.js
+       L14907 | [JS ] UMBRAL v13 OLEADA 5: scenarios/aster7/branch_b.js
+       L14921 | [JS ] UMBRAL v13: scenarios/bid1/meta.js
+       L14928 | [JS ] UMBRAL v13: scenarios/bid1/branch_a.js
+       L14935 | [JS ] UMBRAL v13: scenarios/bid1/branch_b.js
+       L14953 | [JS ] UMBRAL v13 OLEADA 4: scenarios/ender11/meta.js
+       L14960 | [JS ] UMBRAL v13 OLEADA 4: scenarios/ender11/branch_a.js
+       L14967 | [JS ] UMBRAL v13 OLEADA 4: scenarios/ender11/branch_b.js
+       L14981 | [JS ] UMBRAL v13 OLEADA 2: scenarios/forge2/meta.js
+       L14988 | [JS ] UMBRAL v13 OLEADA 2: scenarios/forge2/branch_a.js
+       L14995 | [JS ] UMBRAL v13 OLEADA 2: scenarios/forge2/branch_b.js
+       L15009 | [JS ] UMBRAL v13 OLEADA 1: scenarios/gdp5/meta.js
+       L15016 | [JS ] UMBRAL v13 OLEADA 1: scenarios/gdp5/branch_a.js
+       L15023 | [JS ] UMBRAL v13 OLEADA 1: scenarios/gdp5/branch_b.js
+       L15037 | [JS ] UMBRAL v13 OLEADA 4: scenarios/grid10/meta.js
+       L15044 | [JS ] UMBRAL v13 OLEADA 4: scenarios/grid10/branch_a.js
+       L15051 | [JS ] UMBRAL v13 OLEADA 4: scenarios/grid10/branch_b.js
+       L15065 | [JS ] UMBRAL v13 OLEADA 3: scenarios/hydro4/meta.js
+       L15072 | [JS ] UMBRAL v13 OLEADA 3: scenarios/hydro4/branch_a.js
+       L15079 | [JS ] UMBRAL v13 OLEADA 3: scenarios/hydro4/branch_b.js
+       L15093 | [JS ] UMBRAL v13 OLEADA 2: scenarios/logiser3/meta.js
+       L15100 | [JS ] UMBRAL v13 OLEADA 2: scenarios/logiser3/branch_a.js
+       L15107 | [JS ] UMBRAL v13 OLEADA 2: scenarios/logiser3/branch_b.js
+       L15121 | [JS ] UMBRAL v13: scenarios/muthur6/meta.js
+       L15128 | [JS ] UMBRAL v13: scenarios/muthur6/branch_a.js
+       L15135 | [JS ] UMBRAL v13: scenarios/muthur6/branch_b.js
+       L15153 | [JS ] UMBRAL v13 OLEADA 3: scenarios/quiro7/meta.js
+       L15160 | [JS ] UMBRAL v13 OLEADA 3: scenarios/quiro7/branch_a.js
+       L15167 | [JS ] UMBRAL v13 OLEADA 3: scenarios/quiro7/branch_b.js
+       L15181 | [JS ] UMBRAL v13 OLEADA 1: scenarios/vault8/meta.js
+       L15188 | [JS ] UMBRAL v13 OLEADA 1: scenarios/vault8/branch_a.js
+       L15195 | [JS ] UMBRAL v13 OLEADA 1: scenarios/vault8/branch_b.js
+       L15209 | [JS ] UMBRAL v13: ui_shell.js (adaptadores, riesgos, UmbralCommands y arranque)
+       L16079 | [JS ] UMBRAL v13: ModalManager (<dialog>) y HistoryRouter
+       L16411 | [JS ] UMBRAL v13: engine/portal_helpers.js
+       L16425 | [CSS] UMBRAL v13: styles/portal.css (portal y contratos)
+       L16541 | [CSS] UMBRAL v13: <dialog.v12-native-dialog> (Top Layer nativo)
+       L16683 | [JS ] UMBRAL v13: engine/v11_core.js (portal, modales y navegación)
+       L18147 | [JS ] UMBRAL v13: engine/modules_core.js (Mesa de cronograma Gantt)
+       L18603 | [CSS] UMBRAL v13: styles/v11_base.css (portal, modales y cronograma)
+       L19387 | [CSS] UMBRAL v13: Aireado mínimo conservador
+       L19460 | [CSS] UMBRAL v13: Motor de aventura (Actos, Facts, SvgStage, Inventario y Diálogos)
+       L19614 | [CSS] UMBRAL v13 LOTE 1.2: Tokens temáticos unificados + selector de rama
+       L19654 | [CSS] UMBRAL v13 OLEADA 5: Tema aeronáutico APOLO-9 (tokens --v13-*)
+       L19667 | [CSS] UMBRAL v13 OLEADA 5: Tema defensa ASTER-7 (tokens --v13-*)
+       L19680 | [CSS] UMBRAL v13: Tema corporativo BID-1
+       L19693 | [CSS] UMBRAL v13 OLEADA 4: Tema cibercrisis ENDER-11 (tokens --v13-*)
+       L19706 | [CSS] UMBRAL v13 OLEADA 2: Tema industrial FORGE-2 (tokens --v13-*)
+       L19719 | [CSS] UMBRAL v13 OLEADA 1: Tema ingeniería híbrida GDP-5 (tokens --v13-*)
+       L19732 | [CSS] UMBRAL v13 OLEADA 4: Tema eléctrico GRID-10 (tokens --v13-*)
+       L19745 | [CSS] UMBRAL v13 OLEADA 3: Tema hidráulico HYDRO-4 (tokens --v13-*)
+       L19758 | [CSS] UMBRAL v13 OLEADA 2: Tema cadena de frío LOGISER-3 (tokens --v13-*)
+       L19771 | [CSS] UMBRAL v13: Tema CRT fósforo verde MUTHUR-6
+       L19787 | [CSS] UMBRAL v13 OLEADA 3: Tema clínico QUIRO-7 (tokens --v13-*)
+       L19800 | [CSS] UMBRAL v13 OLEADA 1: Tema bancario VAULT-8 (tokens --v13-*)
+       L19813 | [CSS] UMBRAL v13: Retrowave Táctico Disciplinado (legibilidad + presupuesto cromático)
+       L20686 | [CSS] UMBRAL v13: Avatares Tacticos CRT Vectoriales + 11 Sistemas CAD 160x160
+       L20716 | [CSS] UMBRAL v13 U-02: Barra de confirmacion most-least sticky
+       L20723 | [CSS] UMBRAL v13: Haz CRT Alien (1979) - Flash RTL + Fosforo incandescente (v2 calibrado)
+       L20734 | [CSS] UMBRAL v13: Tema claro Cyber-Pastel
+       L20850 | [CSS] UMBRAL v13: Avatares Vectoriales + Sistemas CAD en Tema Claro Cyber-Pastel
+       L20869 | [CSS] UMBRAL v13 U-01: Contraste de widgets oscuros en html.doc-light
+       L20890 | [CSS] UMBRAL v13 U-02: ml-confirm-bar sticky en Cyber-Pastel
+       L20894 | [CSS] UMBRAL v13 U-03: Bordes WCAG 1.4.11 (>=3.0:1) y select #dfe7f2
+       L20900 | [CSS] UMBRAL v13: Haz CRT y fosforo en Tema Claro Cyber-Pastel (v2 calibrado)
      === FIN DEL ÍNDICE === -->
 <html lang="es" data-text-size="medium" data-theme="dark" data-surface="inbox" data-reduce-motion="false">
 <head>
@@ -3035,17 +3041,25 @@ const UmbralErrorLog={
   }
 };
 const UmbralAudioBus={
-  ctx:null,get(){
+  /* s4d-hammer-unlock */
+  ctx:null,unlocked:false,
+  unlock(){
+    this.unlocked=true;
+    if(this.ctx&&this.ctx.state==='suspended'){
+      try{ this.ctx.resume().catch(()=>{}); }catch(_){}
+    }
+  },
+  get(allowCreate=false){
+    if(!this.unlocked&&!allowCreate)return null;
     const AC=window.AudioContext||window.webkitAudioContext;
     if(!AC)return null;
     if(!this.ctx||this.ctx.state==='closed'){
-      try{ this.ctx=new AC(); }
-      catch(e){
+      try{ this.ctx=new AC(); } catch(e){
         UmbralErrorLog.record('audiobus.create',e);
         return null;
       }
     }
-    if(this.ctx.state==='suspended'){
+    if(this.ctx.state==='suspended'&&this.unlocked){
       try{
         this.ctx.resume().catch(()=>{});
       } catch(_){}
@@ -3053,60 +3067,307 @@ const UmbralAudioBus={
     return this.ctx;
   }
 };
+if(typeof window==='object'&&window.addEventListener){
+  const _uabUnlock=()=>{ UmbralAudioBus.unlock(); };
+  ['pointerdown','mousedown','keydown','touchstart'].forEach(ev=>window.addEventListener(ev,_uabUnlock,{ capture:true,passive:true }));
+}
 
 // [MÓDULO] SoundEngine: Sintetizador base de efectos sonoros de interfaz (Web Audio API)
 const SoundEngine={
-  ctx:null,enabled:true,activeVoices:new Set(),stopAll(){
-    this.activeVoices.forEach(({ oscillator:a,gain:b })=>{
-      a.onended=null;try{ a.stop(); }
-      catch(e){ UmbralErrorLog.record('sound.stop',e); }
-      try{
-        a.disconnect();b.disconnect();
-      } catch(e){
-        UmbralErrorLog.record('sound.disconnect',e);
-      }
+  /* s4c-recipe-BACBBBB */
+  ctx:null,enabled:true,activeVoices:new Set(),_buses:null,_noiseBuf:null,_noiseCursor:0,_lcg:0x6d2b79f5>>>0,
+  CORP_SCENARIOS:Object.freeze(['bid1','vault8','gdp5','quiro7','logiser3']),
+  activeScenarioId(){
+    if(typeof V11Prologue==='object'&&V11Prologue&&V11Prologue.active&&V11Prologue.scenarioId)return V11Prologue.scenarioId;
+    if(typeof UMBRALMode==='object'&&UMBRALMode&&UMBRALMode.current==='profile')return 'bid1';
+    return(typeof state==='object'&&state&&state.scenarioId)||'bid1';
+  },
+  isCorpProfile(sid=null){ return this.CORP_SCENARIOS.includes(sid||this.activeScenarioId()); },
+  isSciFiProfile(sid=null){ return !this.isCorpProfile(sid); },
+  _blocked(){
+    if(!this.enabled)return true;
+    if(typeof UmbralAudioBus==='object'&&UmbralAudioBus&&!UmbralAudioBus.unlocked)return true;
+    if(typeof protectAutosave==='function'&&protectAutosave())return true;
+    if(typeof V11Prologue==='object'&&V11Prologue&&V11Prologue.active)return false;
+    if(typeof UMBRALMode==='object'&&UMBRALMode&&UMBRALMode.current!=='game')return false;
+    return !!(typeof state==='object'&&state&&(state.isFinished||state.isPaused));
+  },
+  stopAll(){
+    this.activeVoices.forEach(v=>{
+      const srcs=v.sources||[v.oscillator||v.source].filter(Boolean);
+      const extra=v.nodes||(v.gain?[v.gain]:[]);
+      srcs.forEach(src=>{
+        src.onended=null;
+        try{ src.stop(); }catch(e){ UmbralErrorLog.record('sound.stop',e); }
+        try{ src.disconnect(); }catch(_){}
+      });
+      extra.forEach(n=>{
+        try{ n.disconnect(); }catch(e){ UmbralErrorLog.record('sound.disconnect',e); }
+      });
     });
     this.activeVoices.clear();
-  },init(){
-    if(state.isFinished||state.isPaused||!this.enabled)return;
-    this.ctx=UmbralAudioBus.get();
-  },tone(b,a,c='sine',d=0.11){
-    if(state.isFinished||state.isPaused||!this.enabled)return;
-    try{
-      this.init();
-      const o=this.ctx.createOscillator();
-      const g=this.ctx.createGain();
-      o.type=c;
-      o.frequency.setValueAtTime(b,this.ctx.currentTime);
-      g.gain.setValueAtTime(d,this.ctx.currentTime);
-      g.gain.exponentialRampToValueAtTime(0.001,this.ctx.currentTime+a);
-      o.connect(g);
-      g.connect(this.ctx.destination);
-      const h={ oscillator:o,gain:g };
-      this.activeVoices.add(h);
-      o.onended=()=>{
-        this.activeVoices.delete(h);
-        o.disconnect();
-        g.disconnect();
-      };
-      o.start();
-      o.stop(this.ctx.currentTime+a);
-    } catch(e){
-      UmbralErrorLog.record('sound.tone',e);
+  },
+  init(force=false){
+    if(!force&&this._blocked())return;
+    if(typeof UmbralAudioBus==='object'&&typeof UmbralAudioBus.get==='function'){
+      this.ctx=UmbralAudioBus.get(force);
+    } else {
+      if(!this.ctx||this.ctx.state==='closed'){
+        const A=window.AudioContext||window.webkitAudioContext;
+        if(A){ try{ this.ctx=new A(); }catch(e){ UmbralErrorLog.record('sound.ctx',e); } }
+      }
+      if(this.ctx&&this.ctx.state==='suspended'){ try{ this.ctx.resume().catch(()=>{}); }catch(_){} }
     }
-  },confirm(){ this.tone(520,0.08,'sine',0.09); },beep5Min(){
-    this.tone(880,0.16,'square',0.15);
-    SessionTimers.timeout(()=>this.tone(1320,0.3,'square',0.16),200);
-  },pingAlert(){
-    this.tone(1046.5,0.12,'triangle',0.15);
-    SessionTimers.timeout(()=>this.tone(1318.5,0.18,'triangle',0.15),140);
-  },crisisKlaxon(){
-    this.tone(420,0.22,'sawtooth',0.16);
-    SessionTimers.timeout(()=>this.tone(310,0.32,'sawtooth',0.16),240);
-  },success(){
-    this.tone(587.3,0.09,'triangle',0.13);
-    SessionTimers.timeout(()=>this.tone(880,0.2,'triangle',0.14),100);
-  },error(){ this.tone(155,0.28,'sawtooth',0.16); }
+    if(this.ctx&&(!this._buses||this._buses.ctx!==this.ctx))this._buildBuses(this.ctx);
+  },
+  _buildBuses(c){
+    const hpS=c.createBiquadFilter(); hpS.type='highpass'; hpS.frequency.value=88;
+    const lpS=c.createBiquadFilter(); lpS.type='lowpass'; lpS.frequency.value=3250; lpS.Q.value=0.9;
+    const ws=c.createWaveShaper();
+    const curve=new Float32Array(256);
+    for(let i=0;i<256;i++){ const x=(i*2)/255-1; curve[i]=Math.tanh(x*1.45); }
+    ws.curve=curve;
+    const dryS=c.createGain(); dryS.gain.value=0.88;
+    const dlyS=c.createDelay(0.1); dlyS.delayTime.value=0.034;
+    const fbS=c.createGain(); fbS.gain.value=0.17;
+    const wetS=c.createGain(); wetS.gain.value=0.14;
+    const outS=c.createGain(); outS.gain.value=0.92;
+    hpS.connect(lpS); lpS.connect(ws);
+    ws.connect(dryS); dryS.connect(outS);
+    ws.connect(dlyS); dlyS.connect(fbS); fbS.connect(dlyS); dlyS.connect(wetS); wetS.connect(outS);
+    outS.connect(c.destination);
+    const hpC=c.createBiquadFilter(); hpC.type='highpass'; hpC.frequency.value=80;
+    const lpC=c.createBiquadFilter(); lpC.type='lowpass'; lpC.frequency.value=5400; lpC.Q.value=0.65;
+    const outC=c.createGain(); outC.gain.value=0.88;
+    hpC.connect(lpC); lpC.connect(outC); outC.connect(c.destination);
+    this._buses={ ctx:c,scifi:hpS,corp:hpC };
+  },
+  _noise(c){
+    if(this._noiseBuf&&this._noiseBuf.sampleRate===c.sampleRate)return this._noiseBuf;
+    const len=Math.max(1,Math.floor(c.sampleRate*0.65));
+    const b=c.createBuffer(1,len,c.sampleRate),d=b.getChannelData(0);
+    let s=this._lcg;
+    for(let i=0;i<len;i++){ s=(Math.imul(1664525,s)+1013904223)>>>0; d[i]=(s/4294967296)*2-1; }
+    this._lcg=s; this._noiseBuf=b; return b;
+  },
+  _dest(sid=null){
+    if(!this.ctx)return null;
+    if(!this._buses||this._buses.ctx!==this.ctx)return this.ctx.destination;
+    return this.isCorpProfile(sid)?this._buses.corp:this._buses.scifi;
+  },
+  _track(sources,nodes){
+    const srcs=Array.isArray(sources)?sources:[sources];
+    const extra=Array.isArray(nodes)?nodes:[nodes];
+    const h={ sources:srcs,nodes:extra };
+    this.activeVoices.add(h);
+    const primary=srcs[0];
+    if(primary){
+      primary.onended=()=>{
+        this.activeVoices.delete(h);
+        srcs.forEach(s=>{ try{ s.disconnect(); }catch(_){} });
+        extra.forEach(n=>{ try{ n.disconnect(); }catch(_){} });
+      };
+    }
+  },
+  tone(b,a,c='sine',d=0.11,when=0,endFreq=null,sid=null){
+    if(this._blocked())return;
+    try{
+      this.init(); if(!this.ctx)return;
+      const t=this.ctx.currentTime+Math.max(0,when);
+      const o=this.ctx.createOscillator(),g=this.ctx.createGain();
+      o.type=c;
+      o.frequency.setValueAtTime(b,t);
+      if(Number.isFinite(endFreq)&&endFreq>20)o.frequency.exponentialRampToValueAtTime(endFreq,t+a);
+      g.gain.setValueAtTime(0.0001,t);
+      g.gain.linearRampToValueAtTime(d,t+(a<=0.025?0.0012:0.004));
+      g.gain.exponentialRampToValueAtTime(0.0008,t+a);
+      o.connect(g); g.connect(this._dest(sid));
+      this._track(o,g); o.start(t); o.stop(t+a+0.006);
+    }catch(e){ UmbralErrorLog.record('sound.tone',e); }
+  },
+  mechBurst(freq=1850,q=4.2,vol=0.075,dur=0.018,when=0,sid=null){
+    if(this._blocked())return;
+    try{
+      this.init(); if(!this.ctx)return;
+      const t=this.ctx.currentTime+Math.max(0,when);
+      const buf=this._noise(this.ctx);
+      const ns=this.ctx.createBufferSource(); ns.buffer=buf;
+      const bp=this.ctx.createBiquadFilter(); bp.type='bandpass';
+      bp.frequency.setValueAtTime(freq,t); bp.Q.value=q;
+      const g=this.ctx.createGain();
+      g.gain.setValueAtTime(0.0001,t);
+      g.gain.linearRampToValueAtTime(vol,t+0.0012);
+      g.gain.exponentialRampToValueAtTime(0.0008,t+dur);
+      ns.connect(bp); bp.connect(g); g.connect(this._dest(sid));
+      const maxOff=Math.max(0.01,buf.duration-dur-0.02);
+      this._noiseCursor=(this._noiseCursor+0.0431)%maxOff;
+      this._track(ns,[bp,g]); ns.start(t,this._noiseCursor,dur+0.006);
+    }catch(e){ UmbralErrorLog.record('sound.mech',e); }
+  },
+  relayClick(freq=1850,vol=0.06,dur=0.016,when=0,sid=null){ this.mechBurst(freq,4.5,vol,dur,when,sid); },
+  crtLineSweep(dur=0.145,baseHz=920,sid=null){
+    if(this._blocked())return;
+    try{
+      this.init(); if(!this.ctx)return;
+      const corp=this.isCorpProfile(sid);
+      const effDur=corp?Math.min(0.105,dur):Math.min(0.22,dur);
+      const t=this.ctx.currentTime;
+      const ns=this.ctx.createBufferSource(); ns.buffer=this._noise(this.ctx);
+      const bp=this.ctx.createBiquadFilter(); bp.type='bandpass'; bp.Q.value=corp?7.5:5.6;
+      bp.frequency.setValueAtTime(corp?2400:1950,t);
+      bp.frequency.exponentialRampToValueAtTime(corp?620:380,t+effDur);
+      const g=this.ctx.createGain();
+      g.gain.setValueAtTime(0.0001,t);
+      g.gain.linearRampToValueAtTime(corp?0.028:0.056,t+0.014);
+      g.gain.exponentialRampToValueAtTime(0.0008,t+effDur);
+      ns.connect(bp); bp.connect(g); g.connect(this._dest(sid));
+      this._track(ns,[bp,g]); ns.start(t); ns.stop(t+effDur+0.01);
+      this.tone(corp?baseHz*1.1:baseHz*0.78,effDur*0.82,'sine',corp?0.022:0.044,0,corp?240:145,sid);
+    }catch(e){ UmbralErrorLog.record('sound.sweep',e); }
+  },
+  typeHammer(charIdx=0,isLineEnd=false,sid=null,baseHz=1240){
+    /* s4e-muthur-1979-beep */
+    if(this._blocked())return;
+    try{
+      this.init(); if(!this.ctx)return;
+      const corp=this.isCorpProfile(sid);
+      const t=this.ctx.currentTime;
+      const scale=Math.max(0.88,Math.min(1.12,(Number(baseHz)||1240)/1240));
+      const dest=this._dest(sid);
+      if(isLineEnd){
+        const f1=(corp?659.25:622.25)*scale, f2=(corp?523.25:493.88)*scale;
+        const dur=corp?0.046:0.056;
+        const o=this.ctx.createOscillator(),lp=this.ctx.createBiquadFilter(),g=this.ctx.createGain();
+        o.type=corp?'sine':'square';
+        o.frequency.setValueAtTime(f1,t);
+        o.frequency.setValueAtTime(f2,t+dur*0.48);
+        lp.type='lowpass'; lp.frequency.setValueAtTime(corp?2600:1750,t); lp.Q.value=corp?0.7:1.5;
+        g.gain.setValueAtTime(0.0001,t);
+        g.gain.linearRampToValueAtTime(corp?0.024:0.028,t+0.002);
+        g.gain.setValueAtTime(corp?0.022:0.025,t+dur*0.62);
+        g.gain.exponentialRampToValueAtTime(0.0006,t+dur);
+        o.connect(lp); lp.connect(g); g.connect(dest);
+        this._track(o,[lp,g]); o.start(t); o.stop(t+dur+0.006);
+        return;
+      }
+      const bank=corp?[660,740,784,700]:[784,932,830,988,880,740];
+      const f0=bank[Math.abs((charIdx*5)%bank.length)]*scale;
+      const dur=corp?0.012:0.016, hold=corp?0.004:0.006, vol=corp?0.021:0.027;
+      const o=this.ctx.createOscillator(),lp=this.ctx.createBiquadFilter(),g=this.ctx.createGain();
+      o.type=corp?'sine':'square';
+      o.frequency.setValueAtTime(f0,t);
+      lp.type='lowpass'; lp.frequency.setValueAtTime(corp?2800:1850,t); lp.Q.value=corp?0.7:1.6;
+      g.gain.setValueAtTime(0.0001,t);
+      g.gain.linearRampToValueAtTime(vol,t+0.001);
+      g.gain.setValueAtTime(vol,t+hold);
+      g.gain.exponentialRampToValueAtTime(0.0006,t+dur);
+      o.connect(lp); lp.connect(g); g.connect(dest);
+      this._track(o,[lp,g]); o.start(t); o.stop(t+dur+0.005);
+    }catch(e){ UmbralErrorLog.record('sound.type',e); }
+  },
+  dataBurst(urgent=false,sid=null){
+    if(this._blocked())return;
+    const isUrg=typeof urgent==='number'?urgent>=7:!!urgent;
+    const effSid=typeof sid==='string'?sid:null;
+    const corp=this.isCorpProfile(effSid);
+    this.mechBurst(corp?2450:2050,5.5,corp?0.032:0.045,0.011,0,effSid);
+    const f1=corp?987.77:880.0, f2=corp?1479.98:1318.51, f3=isUrg?(corp?1975.53:1760.0):null;
+    this.tone(f1,0.034,'sine',0.038,0.008,null,effSid);
+    this.tone(f2,0.046,'sine',0.036,0.036,null,effSid);
+    if(f3)this.tone(f3,0.052,'sine',0.032,0.068,null,effSid);
+  },
+  uiTap(sid=null){
+    if(this._blocked())return;
+    const corp=this.isCorpProfile(sid);
+    this.mechBurst(corp?2100:1620,4.2,corp?0.042:0.064,0.013,0,sid);
+    this.tone(corp?310:235,0.018,'triangle',corp?0.028:0.045,0.002,115,sid);
+  },
+  confirm(sid=null){
+    if(this._blocked())return;
+    const corp=this.isCorpProfile(sid);
+    this.mechBurst(corp?1680:1180,3.2,corp?0.068:0.105,0.024,0,sid);
+    this.tone(corp?148:116,0.095,'triangle',corp?0.095:0.135,0,46,sid);
+    this.mechBurst(corp?2400:1920,5.0,corp?0.036:0.052,0.012,0.034,sid);
+    this.tone(corp?880:740,0.062,'sine',0.042,0.038,null,sid);
+  },
+  beep5Min(sid=null){
+    if(this._blocked())return;
+    this.mechBurst(1950,4.5,0.055,0.015,0,sid);
+    this.tone(880,0.085,'triangle',0.082,0.012,null,sid);
+    this.tone(1318.5,0.135,'sine',0.088,0.125,null,sid);
+  },
+  pingAlert(sid=null){
+    if(this._blocked())return;
+    try{
+      this.init(); if(!this.ctx)return;
+      const corp=this.isCorpProfile(sid);
+      this.mechBurst(2300,4.8,0.065,0.014,0,sid);
+      const pulses=[0.015,0.145,0.275];
+      pulses.forEach((dt,idx)=>{
+        const t=this.ctx.currentTime+dt,dur=0.095;
+        const car=this.ctx.createOscillator(),mod=this.ctx.createOscillator();
+        const modGain=this.ctx.createGain(),env=this.ctx.createGain();
+        car.type=corp?'sine':'triangle';
+        car.frequency.setValueAtTime(idx===2?(corp?1760:2093):(corp?1480:1760),t);
+        mod.type='sine';
+        mod.frequency.setValueAtTime(corp?24:34,t);
+        modGain.gain.setValueAtTime(0.038,t);
+        env.gain.setValueAtTime(0.072,t);
+        env.gain.exponentialRampToValueAtTime(0.001,t+dur);
+        mod.connect(modGain); modGain.connect(env.gain);
+        car.connect(env); env.connect(this._dest(sid));
+        this._track([car,mod],[modGain,env]);
+        mod.start(t); car.start(t);
+        mod.stop(t+dur+0.005); car.stop(t+dur+0.005);
+      });
+    }catch(e){ UmbralErrorLog.record('sound.ping',e); }
+  },
+  crisisKlaxon(sid=null){
+    if(this._blocked())return;
+    try{
+      this.init(); if(!this.ctx)return;
+      const corp=this.isCorpProfile(sid);
+      this.mechBurst(980,3.0,0.11,0.032,0,sid);
+      this.tone(98,0.24,'triangle',0.145,0,38,sid);
+      const cycles=corp?[0.02,0.30]:[0.02,0.34];
+      cycles.forEach(dt=>{
+        const t=this.ctx.currentTime+dt,dur=corp?0.23:0.29;
+        const o1=this.ctx.createOscillator(),o2=this.ctx.createOscillator();
+        const flt=this.ctx.createBiquadFilter(),g=this.ctx.createGain();
+        o1.type='sawtooth'; o2.type='sawtooth';
+        const fHi=corp?440:392, fLo=corp?311.13:261.63;
+        o1.frequency.setValueAtTime(fLo,t);
+        o1.frequency.linearRampToValueAtTime(fHi,t+dur*0.38);
+        o1.frequency.exponentialRampToValueAtTime(fLo*0.88,t+dur);
+        o2.frequency.setValueAtTime(fLo*1.011,t);
+        o2.frequency.linearRampToValueAtTime(fHi*1.011,t+dur*0.38);
+        o2.frequency.exponentialRampToValueAtTime(fLo*0.89,t+dur);
+        flt.type='lowpass'; flt.Q.value=corp?2.4:4.6;
+        flt.frequency.setValueAtTime(corp?1650:1380,t);
+        flt.frequency.exponentialRampToValueAtTime(620,t+dur);
+        g.gain.setValueAtTime(0.0001,t);
+        g.gain.linearRampToValueAtTime(corp?0.075:0.098,t+0.018);
+        g.gain.exponentialRampToValueAtTime(0.001,t+dur);
+        o1.connect(flt); o2.connect(flt); flt.connect(g); g.connect(this._dest(sid));
+        this._track([o1,o2],[flt,g]);
+        o1.start(t); o2.start(t);
+        o1.stop(t+dur+0.008); o2.stop(t+dur+0.008);
+      });
+    }catch(e){ UmbralErrorLog.record('sound.klaxon',e); }
+  },
+  success(sid=null){
+    if(this._blocked())return;
+    this.mechBurst(1900,4.5,0.048,0.014,0,sid);
+    this.tone(110,0.06,'triangle',0.065,0,54,sid);
+    this.tone(783.99,0.055,'sine',0.058,0.015,null,sid);
+    this.tone(1174.66,0.095,'sine',0.062,0.068,null,sid);
+  },
+  error(sid=null){
+    if(this._blocked())return;
+    this.mechBurst(860,3.2,0.095,0.026,0,sid);
+    this.tone(185,0.14,'sawtooth',0.082,0.01,123.47,sid);
+    this.tone(123.47,0.20,'triangle',0.095,0.115,82.41,sid);
+  }
 };
 const UIIcons={
   inbox:"<path d=\"M4 5h16v14H4zM4 13h5l2 3h2l2-3h5M8 8h8M8 10h5\"/>",docs:"<path d=\"M6 3h9l4 4v14H6zM15 3v5h4M9 12h7M9 15h7M9 18h4\"/>",wbs:"<path d=\"M12 3v5M5 13v-3h14v3M5 17v4M19 17v4\"/><rect x=\"8\" y=\"3\" width=\"8\" height=\"5\" rx=\"1\"/><rect x=\"1\" y=\"13\" width=\"8\" height=\"5\" rx=\"1\"/><rect x=\"15\" y=\"13\" width=\"8\" height=\"5\" rx=\"1\"/>",speed:"<path d=\"M9 4 5 8v8l4 4M15 4l4 4v8l-4 4M9 8l6 4-6 4M12 3v18\"/>",appearance:"<path d=\"M12 3a9 9 0 1 0 0 18h2a2 2 0 0 0 1-4c-1-.7-.5-2 1-2h2a3 3 0 0 0 3-3 9 9 0 0 0-9-9Z\"/><circle cx=\"7\" cy=\"10\" r=\".8\"/><circle cx=\"10\" cy=\"6.5\" r=\".8\"/><circle cx=\"15\" cy=\"7\" r=\".8\"/><circle cx=\"17\" cy=\"11\" r=\".8\"/>",audio:"<path d=\"m3 9 4 0 5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14\"/>",mute:"<path d=\"m3 9 4 0 5-4v14l-5-4H3zM16 9l5 6M21 9l-5 6\"/>",node:"<path d=\"m12 2 8.5 5v10L12 22l-8.5-5V7zM8 8l8 8M16 8l-8 8\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>",check:"<path d=\"m5 12 4 4L19 6\"/><path d=\"M20 12v7H4V4h10\"/>",clock:"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 6v6l4 2\"/>"
@@ -3207,9 +3468,6 @@ function syncAudioControl(){
   a.title=SoundEngine.enabled?'Sonido activado':'Sonido desactivado';
 }
 const UmbralAvatarEngine = Object.freeze({
-  frame64: '<rect x="3" y="3" width="58" height="58" rx="6" class="av-crt-bg"/>'
-    + '<path d="M8 13V8h5M56 13V8h-5M8 51v5h5M56 51v5h-5" class="av-hud-corner"/>'
-    + '<path d="M9 11h7M9 14h4M48 11h7" class="av-hud-telemetry"/>',
   frame160: '<rect x="4" y="4" width="152" height="152" rx="12" class="av-crt-bg"/>'
     + '<rect x="8" y="8" width="144" height="144" rx="9" class="av-hud-border"/>'
     + '<path d="M16 28V16h12 M144 28V16h-12 M16 132v12h12 M144 132v12h-12" class="av-hud-corner"/>'
@@ -3219,48 +3477,31 @@ const UmbralAvatarEngine = Object.freeze({
     'M61 88l2 -1l8 -1l2 2l-3 3l-6 -1 M94 108v-4 M104 84l-1 18 M70 60l-10 7 M96 90l-2 1h-4l-4 -3 M82 90l1 -6 M73 130l-9 -5 M84 108l2 2l-1 1 M62 135v-4 M63 135l9 4 M89 56v2 M47 79l1 1l3 22 M87 138l10 -4 M64 142l3 13 M86 79h6l11 4 M99 56l5 8 M97 87h-10 M111 66l-3 2l1 4 M134 142l1 -3 M110 72h1 M112 70v-4 M112 70l1 4l-1 2 M83 140h-1h-6 M75 114h1 M47 77v-7 M83 59l-6 8l-7 3 M87 133l4 -1l1 -3 M85 74l1 -1 M42 110l2 -1 M51 102l2 2l4 -1 M76 62l-4 4l-3 4 M88 59l-3 7l-9 7 M76 114l-1 -3 M76 114h7l1 -2 M75 111l5 -2 M62 114l-4 -11 M45 108l2 -6 M45 109l3 1l2 5h2l2 3 M55 84l6 -9l8 -5 M84 100v-1 M88 121l-1 -2l1 -2l6 1 M14 155l5 -12l4 -4 M73 130v8 M47 79l-2 2l-1 5 M117 110l-3 -2 M112 100l4 -6v-10l-2 -2 M112 100l-3 1 M112 100l2 4v4 M83 130h-7 M48 132l-1 -3 M68 83l1 -1 M110 92l3 -2v-8 M95 142l-13 4h-8l-10 -4 M59 62l6 -6h1 M96 117l6 -15 M96 117l9 -1 M74 111h-2 M48 133l4 3l8 9 M111 133l3 2l4 1 M87 138v-4 M112 80l-2 3v9 M112 128l-6 -8l-1 -4 M52 57l-5 13 M89 59l5 9l4 3 M44 86l-1 7l4 8 M120 152l-3 1 M83 139v-9 M101 143l-1 1 M64 94l4 1l5 -3 M47 128l1 -1 M109 76l-3 2v3l-2 2 M84 130h2 M51 102h-3 M100 142l9 -14 M62 145v1l-1 2 M54 118l-6 9 M112 115l-2 -4 M95 141l2 -7 M111 133l-10 10 M89 121l5 -1 M76 140l-3 -1 M64 142l-2 -6 M63 155l-2 -7 M110 111l4 -3 M110 111l-5 5 M111 132l1 -3 M68 132l-6 -2 M60 82l14 -4 M84 110v-1 M116 153l-1 2h-4l-1 -1 M76 139v-8 M96 155l4 -11 M23 139l8 -5l15 -6 M62 130v-4l2 -1 M109 76v-2 M68 133l2 1 M118 136l1 -2 M118 136l15 6 M29 155l-1 -1l-3 -11 M61 145l-2 -5l-11 -13 M131 155l2 -13 M58 102v-2l-2 -4l-1 -12 M44 86l3 7 M99 142l-1 1l2 1 M109 101l1 -8 M109 76l3 1 M95 142l-3 13 M75 98v3l4 1l5 -2 M86 92l4 3l7 -1 M87 130l5 -2 M23 139l2 4 M95 62l3 5l1 3 M113 128l20 8l2 2 M94 120v-2 M94 120l1 5 M25 143l23 -10 M80 109l1 -1h3 M80 109l1 1h3 M113 81l-1 -1 M52 56v-3l5 -5l7 -4l12 -4h6l13 4l10 7l1 4 M61 148l-1 -2 M76 130h-3 M48 78h5 M116 153l-4 -1l-2 2 M65 107v-2 M64 125v-7 M108 153l2 1 M62 115l2 3 M111 66l-5 -10 M88 122l-3 3h-8l-13 -7 M54 78l1 6 M122 155l1 -1v-4l-1 -1h-17l-1 2l1 4 M106 56l-11 -8l-11 -4h-8l-11 3l-12 9 M76 85l1 5 M56 70l-2 7 M92 128l3 -2 M103 82l-1 -7l-3 -4 M87 133l-1 -3 M62 115l-7 3 M136 139l3 3l6 13 M109 101l-2 3l-4 -2 M112 79v-2 M46 70l-4 2 M87 139l-3 1 M96 126l1 2v6',
     'M40 68l5 -1 M84 96l1 2l-1 2l-6 1l-4 -2l2 -3 M108 88l-3 4 M53 94l1 -2 M26 142l-1 -3 M125 135l-2 3 M102 96l-3 -1 M54 91l3 -3v-12l9 -15 M67 141l10 2h5l11 -3 M104 97l1 1l1 -3l-1 -2 M49 135l-3 8 M95 117l5 2l7 9 M88 86v-1l6 -1l4 2 M115 150h-2 M123 139l-11 -4 M95 48l5 4 M112 51h-4 M51 98l-1 -2 M66 61v-1 M66 61l7 8h1 M52 98l1 6 M62 86l4 -2l6 2 M66 53l2 2 M52 86v2l2 3 M39 138l10 -4 M44 145l2 -1 M70 152l1 2 M47 144l12 -3l9 11 M90 71l-2 -4 M92 72l-1 -1 M108 108v-1l-1 -1 M100 92l-1 2 M85 107l2 3l-3 2l-4 1l-6 -1l-2 -3l4 -2h5 M49 134l3 -3v-3 M104 52h3 M66 141l-2 -8l1 -15 M54 96l2 -1 M114 77v-1 M120 153l-5 1h-9 M68 51l3 -3l5 -1 M37 134l1 3 M114 84h2 M50 96l-5 -7l2 -4v-11l-2 -7 M98 79h-8 M77 88v-2 M116 150h5l1 4l-1 1 M108 51l-16 -11l-16 -2l-7 2l-6 7l-8 2l-3 4 M113 144l-11 -3l-9 11 M38 138l-11 4 M108 128l6 15 M99 95l-4 6l-1 5 M57 98l2 1l3 12 M83 84l-1 5 M104 92l-1 -2v-9l-2 -4l-7 -4 M130 155l4 -15 M71 59l4 7 M52 64l6 -6 M113 78h-1 M74 57l3 2 M113 82l1 2 M59 54h-1 M97 112l4 -12l1 -2 M97 112l-2 2l-1 2 M97 112l4 1l3 -6l3 -1 M70 151l-4 -10 M123 139l8 3 M53 104l2 2l2 5l4 1 M53 104l-1 2 M85 107l-1 -1l-2 1 M108 128l5 1l12 5 M72 155l-1 -1 M107 106l1 -7l6 -9v-5 M36 133l-8 3l-3 3 M113 81l1 -3 M52 128l-15 5 M82 107v1l3 -1 M75 136l-5 -10 M89 127l-4 9 M57 97v-1 M50 96l2 -1 M144 155l-7 -14l-2 -1 M88 71l-8 -11 M88 71h2 M88 71l-3 1l-7 -6h-3 M112 150l-8 -1l-2 2v4l4 -1 M29 155l-3 -13 M55 92l2 1v2 M103 72l-7 -5 M62 112l4 4 M112 81l-1 -3 M16 155h1l6 -15l2 -1 M60 81l3 -3h2l8 2 M52 128l6 -8l7 -2 M104 93l-2 3 M45 67l3 -5 M94 140l2 -7l-1 -15 M116 150l-1 1h-2 M66 116l10 7l6 1l4 -2l8 -6 M66 116l-1 2 M58 66l-3 6 M114 75l-1 -11l-6 -11 M102 98v-2 M98 66l-3 -5v-1 M58 52l-4 2h-2 M74 69l1 -3 M74 69l4 5 M51 54l-3 5v2 M126 134l7 3l1 2 M111 78l-1 -2 M112 151h-6v3 M68 152l1 3l2 -1 M66 49l4 -4l9 -4 M90 79l-6 2 M90 79l2 1 M88 155l4 -9l1 -6 M54 96l2 2 M53 96l-1 2',
     'M83 113l-4 1l-3 -1 M64 56l1 2 M72 132h2 M47 79l-1 3 M83 86v6 M102 102l6 -2 M74 138v-5 M48 86l1 -5l-1 -2 M104 150l8 1 M63 115l-6 -14 M99 65v1 M54 63v4l2 1h2 M57 51l5 -1 M119 154h2 M47 73l1 5 M48 133l-3 9 M109 64v4l2 3 M94 115l2 -1 M72 68l2 -1 M65 58l-1 1 M58 68h2l2 -2 M57 64l-3 -1 M72 110l4 -2l10 1 M109 92v-7l1 -1 M112 96l2 -2l1 -10l-3 -1 M14 155l6 -14l3 -3 M98 142v2l-6 5l-3 6 M122 150l-10 1 M48 66l-2 4l1 2 M64 117v6 M72 86h-9 M54 62v-2 M46 142l10 -4h4l2 6l6 7l2 4 M84 133l11 -5 M55 81v8l2 12 M79 72l-1 -1 M74 138l-8 -2 M87 46l-3 -2l-10 1l-2 2 M80 72h5 M104 64v3l-1 1l-4 -1 M48 87l1 5 M109 64l-4 -4 M63 115l-5 3l-8 9 M110 132l-2 -6 M88 87l8 -1 M56 51l1 -3l8 -6l9 -2h11l12 4l6 4v4 M134 140l1 -2 M96 79h-4l-6 2 M64 124v4 M78 70l-3 -3 M46 82l-3 2v8l3 5l3 1 M84 138l-7 1l-3 -1 M62 60l-1 2 M85 155l8 -19 M58 68l-1 -3 M91 104l1 5 M111 92h-2 M135 137l-11 -6l-16 -5 M83 59l-5 -1l-4 5 M64 124l8 5v2 M136 137l2 1l2 5l4 12 M83 60l4 4l12 2 M54 59l1 -4 M98 141l2 -3l12 3 M62 49l2 -2h2l3 2 M48 133l2 -5 M64 128l8 3 M64 128v5l2 3 M102 101l2 -21 M102 80l-3 -1 M84 133v5 M79 72l-2 2l-5 -3v-2 M63 53v1 M134 140l-23 -8 M110 132l3 8 M56 52l-1 1 M134 141l-3 14 M74 63l-7 3h-5 M112 96l-1 3l-3 1 M57 64l4 -1 M84 59l1 -1 M104 63v-3 M75 132l9 1 M82 70h1l2 2 M95 127v-10l-1 -1 M48 66l2 1l-1 4l-1 1 M66 50h-4 M49 64l4 -1 M69 49l3 -2 M69 49v1 M85 72l5 -1 M111 79v3 M108 126l-4 -6l-8 -6 M92 124l-5 4 M65 58l3 -2l1 -5 M46 82l2 4 M75 98l-1 1 M84 138l8 -2 M49 92l-1 4l2 1 M111 92v-8 M65 116l10 7l6 1l9 -4l3 -4 M97 97v-2 M95 128l1 4l-3 4 M98 112l-2 2 M110 64l2 2l1 4l-1 1 M62 60l2 -1 M72 47l3 1l12 -2 M111 92l1 4 M88 116l5 -1 M74 63l1 3 M112 71l-1 7 M48 78l4 -1l3 3 M50 92v1v4 M77 86v6 M111 78l-3 -1l-4 3 M108 101l-1 7l-4 3l-4 1 M62 63v2 M62 60l-8 -1 M84 98v2l-4 2l-6 -2 M87 46l4 1 M102 79v-2l-4 -5l-8 -1 M24 138l2 -3l18 -7l6 -1 M68 105l-2 -1 M50 99l2 2h4 M85 58l-4 -4h-3l-8 7l-3 1l-3 -3 M113 141l2 1 M85 58l3 3l11 3 M108 100v-8 M103 64h-3 M96 50h-3l-2 -3 M103 52l2 8 M74 155l-8 -19 M112 152v-1 M26 140l-2 -2 M26 140l20 -8l2 1 M26 140l-1 4l3 10 M55 80l3 -5l3 -3l10 -3 M58 82l3 -2l4 -1l8 2 M91 47h4l2 2 M97 50l6 2 M67 51l1 -1 M98 112l4 -10 M90 71l-1 -2l-7 -4 M45 154h-9v-2l2 -2h16l2 2v2',
-    'M102 100h3 M47 140l1 -1 M46 64l1 6l2 3 M101 94h2 M78 45h8 M66 47l-2 2l-1 5 M109 124l3 15l-8 3 M54 128l-20 7l-3 3 M61 153v-10 M53 54l-2 -3 M109 65l-1 9 M82 82l2 1 M69 112l-5 -1v-3l2 -2l8 1 M108 62v-4l-3 -6l-5 -6l-10 -6h-4 M50 95v-13 M88 153l3 -9 M54 128l-6 11 M103 63l-2 -6l-4 -7l-11 -10 M76 82l2 4l3 -2l1 -2 M35 153l-1 -2l-2 -12l-1 -1 M107 96h-2l-1 -2 M108 96l-2 4 M97 101l-3 -9l2 -14 M96 78l-6 -6v-5 M96 78l3 -4l5 -1 M68 129l-1 1 M109 124l-6 -8l-3 -1 M48 139l4 3 M50 56l-3 -2 M44 86l1 -2 M98 114l-1 -6 M44 87h2 M97 108l-2 -2 M109 65l-1 -3 M104 142h-2l-4 -5 M61 57h-3 M108 74h-3 M64 56l-1 1 M102 100l-1 -5 M24 154l5 -13l2 -3 M54 142h-2 M91 82h-3 M61 79l-7 -3h-5 M71 54l6 -3l7 -1l11 7 M51 51l3 -6l2 -3l7 -3l11 -1l12 2 M51 51l-4 3 M108 96l4 -2l1 -5l-1 -8l-2 -4 M82 135l-5 12l-2 2 M49 73v2 M69 129v4 M70 84l1 -2h5 M91 92l-5 7 M98 114l-5 8l-11 12 M54 128l9 -7 M109 65l2 1l2 5l-1 3l-2 1 M108 62l-5 1 M75 77l1 1 M38 137h3 M50 96l-3 -2l-1 -2 M98 108l6 -2l2 -5 M63 121l-13 -25 M62 57h1 M98 101l4 -1 M103 68v-4 M64 122v3 M74 149l-4 -15 M58 87l-2 -1l-1 -4 M72 47l-5 7 M74 77l-6 2 M88 110l-12 2 M55 82h-5 M55 82l7 2v2l-3 10l3 2l2 1 M110 77l-4 3l-2 3v10 M104 143l6 5l-1 4l-3 2 M108 74l2 1 M78 89l5 -1 M136 137l-4 6l-3 9 M54 59l-2 4l-2 9l-1 1 M69 128l-1 -6 M90 66l-10 -10l-17 1 M52 143l-6 5l1 5 M103 68l1 5 M100 115l-3 14l-6 15 M110 124l29 11l4 6l4 12 M65 76h1 M62 43l-4 3l-2 7l2 3 M67 121h-3 M89 110l6 -4 M103 68l-3 2h-3l-7 -3 M67 130l2 3 M46 86v-2 M45 84l1 -5l2 -1 M95 106l2 -4 M58 57l-3 1 M82 82l-2 -1l-4 1 M64 125l3 5 M47 54l-3 5v4l2 1 M82 135l8 9 M70 134l-1 -1 M68 121l8 -1l6 -2l6 -5v-3 M62 143l7 -9 M46 87l1 3l-1 2 M105 74l-4 9v11 M49 77v-1 M49 78l1 4 M64 125l-2 7l-1 11 M75 149l-1 4 M75 76l4 -1l5 1 M46 92l-2 -2v-3 M66 96l4 2l1 -2l-1 -2 M54 58h-2l-2 1l-4 5 M91 66h6',
+    'M58 100h-3 M113 140l-1 -1 M114 64l-1 6l-2 3 M59 94h-2 M82 45h-8 M94 47l2 2l1 5 M51 124l-3 15l8 3 M106 128l20 7l3 3 M99 153v-10 M107 54l2 -3 M51 65l1 9 M78 82l-2 1 M91 112l5 -1v-3l-2 -2l-8 1 M52 62v-4l3 -6l5 -6l10 -6h4 M110 95v-13 M72 153l-3 -9 M106 128l6 11 M57 63l2 -6l4 -7l11 -10 M84 82l-2 4l-3 -2l-1 -2 M125 153l1 -2l2 -12l1 -1 M53 96h2l1 -2 M52 96l2 4 M63 101l3 -9l-2 -14 M64 78l6 -6v-5 M64 78l-3 -4l-5 -1 M92 129l1 1 M51 124l6 -8l3 -1 M112 139l-4 3 M110 56l3 -2 M116 86l-1 -2 M62 114l1 -6 M116 87h-2 M63 108l2 -2 M51 65l1 -3 M56 142h2l4 -5 M99 57h3 M52 74h3 M96 56l1 1 M58 100l1 -5 M136 154l-5 -13l-2 -3 M106 142h2 M69 82h3 M99 79l7 -3h5 M89 54l-6 -3l-7 -1l-11 7 M109 51l-3 -6l-2 -3l-7 -3l-11 -1l-12 2 M109 51l4 3 M52 96l-4 -2l-1 -5l1 -8l2 -4 M78 135l5 12l2 2 M111 73v2 M91 129v4 M90 84l-1 -2h-5 M69 92l5 7 M62 114l5 8l11 12 M106 128l-9 -7 M51 65l-2 1l-2 5l1 3l2 1 M52 62l5 1 M85 77l-1 1 M122 137h-3 M110 96l3 -2l1 -2 M62 108l-6 -2l-2 -5 M97 121l13 -25 M98 57h-1 M62 101l-4 -1 M57 68v-4 M96 122v3 M86 149l4 -15 M102 87l2 -1l1 -4 M88 47l5 7 M86 77l6 2 M72 110l12 2 M105 82h5 M105 82l-7 2v2l3 10l-3 2l-2 1 M50 77l4 3l2 3v10 M56 143l-6 5l1 4l3 2 M52 74l-2 1 M82 89l-5 -1 M24 137l4 6l3 9 M106 59l2 4l2 9l1 1 M91 128l1 -6 M70 66l10 -10l17 1 M108 143l6 5l-1 5 M57 68l-1 5 M60 115l3 14l6 15 M50 124l-29 11l-4 6l-4 12 M95 76h-1 M98 43l4 3l2 7l-2 3 M93 121h3 M71 110l-6 -4 M57 68l3 2h3l7 -3 M93 130l-2 3 M114 86v-2 M115 84l-1 -5l-2 -1 M65 106l-2 -4 M102 57l3 1 M78 82l2 -1l4 1 M96 125l-3 5 M113 54l3 5v4l-2 1 M78 135l-8 9 M90 134l1 -1 M92 121l-8 -1l-6 -2l-6 -5v-3 M98 143l-7 -9 M114 87l-1 3l1 2 M55 74l4 9v11 M111 77v-1 M111 78l-1 4 M96 125l2 7l1 11 M85 149l1 4 M85 76l-4 -1l-5 1 M114 92l2 -2v-3 M94 96l-4 2l-1 -2l1 -2 M106 58h2l2 1l4 5 M69 66h-6',
     'M91 71h-2l-11 -7 M69 44l4 -2 M57 96l-1 -9l-2 -4 M77 66l3 4 M94 137l2 -5v-6l-2 -4v-6 M95 116h5 M29 144l2 10 M52 112l-2 1l-4 -3 M104 85l-2 8v3 M31 134l-3 1l-1 2 M65 138l11 3h8l10 -3 M94 114v1 M97 76l-1 -2 M75 86h-1 M57 72l11 -16 M104 142l8 -3 M104 142l7 6l-3 5l-2 1 M120 88l5 2 M108 84v-2l-4 -2 M102 96h3l3 -8v-4 M102 96l-8 18 M103 75l4 -1 M109 99l1 -8l2 -4v-9 M78 64l-3 -7 M107 108v6 M38 132l14 -6 M97 93l-1 1 M68 56l5 7l4 3 M63 82l3 -1l6 3 M130 142l-4 -1 M88 126l-3 8 M91 70l-7 -9 M94 154l1 -7 M65 138l1 5 M93 114l-10 6l-8 -1l-9 -5 M29 143l5 -2 M40 139l-2 -7 M46 110v-12 M75 106l2 -3h5l3 3 M104 85l3 -1 M57 72l-1 7l-2 4 M79 46l-7 1 M129 134l4 2 M78 64l-1 2 M38 91l6 -13l3 -17l5 -10l6 -6l8 -2l4 -4l6 -2h8l8 2l8 4l7 7l5 10l3 15l5 11v2 M65 137l-2 -11l2 -4v-7 M68 154l-2 -10 M88 106h-2 M96 144l-1 -3 M94 140v-2 M45 134v-2 M98 49l7 7l3 6l2 1 M40 139l-6 2 M52 112l6 4 M74 106h-2 M32 134l2 7 M50 62l7 -10 M113 102l-1 9 M108 74l-12 -8l-6 -7 M128 134l-2 7 M60 115h5 M94 74l-8 3 M78 97v-2 M78 97l-3 1l-1 -2 M78 97l6 1l1 -3 M29 143l-2 -6 M66 143l12 3l15 -3 M80 88v-7 M131 143l-3 11 M55 143l-6 5l1 3l3 3 M42 89l-2 2 M94 74l-2 -3 M90 154l3 -10 M84 107l-9 -1 M107 114l5 -2 M107 114l-5 3 M131 142l1 -5 M103 80l1 5 M55 142l-7 -4l4 -12 M58 110l1 4 M143 154l-1 -1l-6 -14l-3 -2 M37 132l-5 2 M51 108l1 4 M112 138l-5 -10v-2 M74 77l-6 -2l-7 1 M40 139l4 -2 M107 126l-5 -6v-3 M107 126l21 8 M108 74h1 M93 143l1 -2 M102 112l-1 3 M40 91h-2 M40 92v10l2 6l4 2 M70 124l5 10 M54 68l7 -10 M68 48l2 -1 M121 134l-1 2 M96 74l2 -1l4 2 M57 96l-4 -2l-1 -5l-1 -4l3 -2 M17 154l5 -11l4 -6 M85 84l4 -2h8 M126 141h-3l-6 -3 M56 142h-1 M75 110l6 1l3 -1l1 -3 M112 112l3 -1l2 -3l3 -5v-15 M103 79l-1 -4 M52 126l4 -5l2 -5 M109 66l1 2 M57 96l9 18 M57 72l-4 2 M75 41h5'
     ]),
     male: Object.freeze([
     'M54 78l-1 -10 M49 155v-4l1 -1l24 -8l1 -2 M64 97l-1 2 M106 86l-1 1l-3 -3 M98 78l2 7 M110 60l-3 -4 M83 140h-3 M94 82l1 6 M73 125l2 1 M53 68v-7l5 -11l5 -5l11 -6l13 -1l10 2l9 8l2 2 M138 142l-24 -8l-5 -2 M110 127l-7 -2 M110 54l-2 -3 M98 107v3 M106 113l-2 1l-2 6 M89 107h9 M110 61l1 14 M65 64l-9 5 M64 106l6 5l14 9l8 4 M65 84l-3 -2 M65 85l1 2 M78 131l1 2l1 6 M84 139v-11l3 -2l2 1 M111 95l-2 3l-2 11 M75 127v1 M110 60l1 -3l-1 -3 M106 104l-2 -6l-1 -1 M96 56v-4l-4 -5l-4 -2h-4 M71 126l-2 -1 M69 123l-7 -7 M71 127l3 1 M70 124h2 M84 140l8 -2l10 -9 M60 56l5 -3 M102 121l1 3 M75 79l6 -4l11 3h2l1 -2 M107 110l-1 3 M61 92l-1 -9 M57 82l1 -1l2 2 M73 134l1 -6 M104 69l-17 -1 M66 84l1 -7l3 -7l-1 -2 M89 127l3 -3 M12 154l6 -15l2 -1 M112 95l3 9v4l-3 2 M62 81l-3 -3h-5 M63 100l1 6 M54 68l7 -8l3 -1l3 1 M58 72l10 -4 M76 126l2 2v3 M89 55l-9 -2h-6l-6 7 M75 140l-10 -5l-6 -6 M51 127l1 4l-1 2l-29 9 M139 143l-4 12 M140 138l-1 -2l-10 -4l-19 -5 M71 126l1 -1 M107 113h3l2 -3 M102 84l4 -2l4 1 M102 84l-2 1 M67 47h2 M100 51v-3 M83 110v-5l7 -9l8 3l4 -2 M88 132l-1 5 M102 78l8 -3 M78 83l3 -1h7 M92 124l10 -3 M95 56l-5 -1 M139 142l1 -4 M22 142l-2 -4 M22 142l3 13 M58 124l2 -4 M50 127l-28 9l-2 2 M68 60l1 7 M76 98l-6 -7 M90 54l-2 -2l-4 -2l-4 -1l-9 1 M109 54l-2 1 M78 102l1 8 M76 140l1 -9 M111 82v-6 M88 131l2 -1 M58 125l1 4 M148 155l-6 -15l-2 -2 M98 111l-6 1 M96 56l4 -1 M74 128h1 M109 128v3 M60 120l6 4h3 M102 129l1 -4 M83 88l7 -2v-2 M76 140h4 M63 99h-3l-6 -9l-1 -4l1 -8 M77 131l-2 -3 M64 106l-1 8l-1 2 M100 52v2 M58 125l-7 2 M102 97l-2 -12 M112 110l-4 -1 M62 116l-2 1v2 M54 131l4 -2 M99 107l1 1 M100 55l5 -1l1 1 M98 51v-4l-4 -4 M102 129l6 2 M111 83l1 12 M88 131l1 -4 M117 150h-13l-1 4l19 1v-4',
     'M90 136h-9 M56 79v-1 M51 125v5 M56 79v3l3 1 M98 89l2 5l-3 2l-5 -1h-3l-1 -1l1 -2 M115 150l4 -2 M59 83l1 -2l-3 -2 M97 80l2 -3h1 M97 80h-5 M97 80l3 7l9 -1 M100 118l-8 3 M52 130l7 -2 M86 77l-3 2 M56 90l2 3 M80 135v-12l-15 -7l-3 -5 M59 88l-3 2 M55 78l-2 1v5l3 6 M73 78l1 -1 M74 97l-6 -7 M110 84v-7 M102 123v3l-3 4l-5 4l-3 1 M135 136l-1 -3l-4 -2l-20 -6 M65 78h-1 M100 118l8 -22l2 -9 M87 77v-3 M87 77l2 1l2 2 M102 122l-2 -4 M60 88v4l-1 1 M90 136l1 4 M107 148l-2 -2v-3l2 -1h4l3 -2l2 2h6l2 1l-1 10h-17l-1 -4 M107 148h3 M62 111l1 -6 M96 104l1 4h-10l-1 -1l1 -3l4 -1h5 M51 130l-25 10 M132 152l2 -12 M115 145h3l1 3 M98 74h2 M104 128l2 1 M66 78h7 M101 77v-2 M101 77l3 2 M88 112h8 M58 94l4 2 M14 152v-4l4 -9l4 -3 M62 111l-2 2l-2 9 M110 125l-7 -3 M74 77l1 -3l3 -1l9 1 M75 77h6l2 2 M136 136l3 4l5 13 M59 88v-4 M134 140l-25 -10l1 -5 M80 136v16 M65 78l4 -10l-1 -9l4 -5l3 -2h8l7 3l12 -2l6 7 M135 136l-1 3 M56 78l2 -2l5 2 M111 84l2 -2v-4l-3 -1 M110 84v2 M25 140l-3 -4 M62 97l1 7 M63 94l-1 2 M92 122l-2 12 M77 106v-7 M109 60l1 -3l-2 -5l-3 -5l-7 -5l-6 -3l-7 -1l-14 1l-8 4l-7 7l-2 6l-1 12l2 9 M109 76v-2 M63 79l1 5 M76 138v14 M109 73v-13 M25 141l5 12 M74 81l8 -1l1 -1 M101 74l7 -1 M82 99l3 -3 M88 74h1 M73 79v1 M57 122l-6 2 M73 81l1 3l2 2l8 1l5 -1l2 -2v-4 M50 125l-10 3l-18 7 M91 152v-12 M100 80l4 -1 M64 104l2 1l4 5l12 9l10 2 M104 79l2 -2h3 M80 135l-8 -1l-6 -3l-6 -5l-2 -4',
     'M84 80l-8 1 M52 58l1 -1 M51 72l-1 2 M114 88v3l-3 3 M71 141l2 4 M69 64l-3 3 M60 106l-5 2l-2 2l-2 10 M56 97h-2l-2 -3 M110 88v-7 M110 88l4 -1 M51 65v6 M100 105l-2 -2h-2 M93 74l-5 2l-7 -2 M34 144l5 -2 M133 154l2 -16 M111 109l3 -3l-1 -7l-2 -4 M61 134l9 6 M73 145l1 -1 M60 70l1 -1l5 -2 M110 94v-6 M56 98l4 1 M136 137l-1 -2l-3 -3l-8 -4 M111 72v2 M114 87v-7l-2 -2 M22 152l-3 1 M111 78v-3 M69 64l14 -5l10 -2l15 1 M84 80l-1 3 M60 104v-5 M100 98h-8l-3 2 M52 58l1 5l-2 1 M98 154l-2 -7 M62 131v-5l-2 -2 M12 144l-4 9 M79 106l3 -6l5 -5 M76 100l-8 -10l-2 -1 M96 104l1 4l-1 3h-4l-5 -1l-2 -2l1 -3l9 -2 M96 136l-11 3l-12 -2 M108 58v-4l-3 -8l-5 -6l-5 -2l-9 -2h-8l-9 2l-4 3 M56 97l3 -6v-9l-4 -10 M25 131l6 -3 M25 131l-5 3 M25 131l8 13 M91 84l3 -3 M60 71l4 6l1 12 M80 73v-1 M106 121l5 2 M102 128l-3 7l-2 1 M108 63l4 -1 M53 134l-8 -12 M69 64l-1 -16l3 -6 M130 134l1 4l-1 5l-6 -4 M52 58l-2 2v4h1 M60 104v2 M88 133l4 -5 M75 144l3 10 M112 134l-1 -10 M57 70v-14 M84 80l4 1 M101 98l2 2v3 M52 72h3 M100 95l2 -3l-5 -8v-8l1 -1l3 1l4 -2l5 1 M76 100v2l-1 3 M13 144l8 4l1 4 M73 123l5 9 M64 103v-3l-2 -2 M94 154l2 -7 M112 62l-1 -2l-3 -2 M112 62l10 4l3 2v2l-5 2h-9 M106 121l-2 -3 M124 139v-2v-9 M124 139l-6 -2l-1 -11 M97 144l7 -9 M60 115l2 5l10 9v8 M108 63h-3 M96 136v7v1 M104 135l18 7l10 6 M66 67l1 1l13 3 M57 71l-2 1 M106 110l-1 -1 M111 134h-1 M61 104h3 M75 100l-3 1 M96 124h-9l-6 -3l-15 -12l-2 -5 M100 81l3 -1l6 1 M64 41l-3 1l-5 5l-4 7l1 3 M80 74l-5 2 M97 145l-1 2 M84 67l15 -5l5 -1l1 2 M101 85l3 1 M110 109l-1 3h-3 M136 137l2 2l6 15 M50 120l-5 2 M62 98l2 -4l1 -4 M62 98l-2 1 M13 144l3 -7l3 -3 M100 95h-8 M53 57l4 -1 M100 96l1 1 M105 112l-2 1v5 M114 136l-2 -2 M111 78l-1 2 M31 150l1 3 M91 95h-3 M57 125l-1 -9 M111 72l-2 -2l-1 -6 M111 123l6 3 M46 138l7 -3 M60 135l-29 15 M72 139l-1 1 M72 138v1 M57 71h3 M74 154l-1 -9 M99 113l-3 2h-6l-2 -1 M97 124l6 -6 M105 108l3 -10l2 -3 M106 108l4 1 M46 138l-6 3 M57 56l3 -8l5 -7 M75 144l-3 -5 M46 138l-4 -8l-4 -4 M82 86l3 -1 M51 120l3 6l7 8 M30 150l-4 -8l-6 -8 M105 63l-24 8 M53 135l5 -1 M124 128l-2 -2h-5 M97 124l-1 11 M60 114v-8 M52 94l2 -2l1 -3v-7l-1 -4l-4 -3 M38 126h-4l-3 2 M104 134l2 -6v-6 M39 141l-8 -13 M49 75l-2 3v10l1 4l3 2 M92 94l-2 -4l-2 2v2 M45 122l-3 1l-4 2 M66 127l1 7 M119 153h-11l-1 -5l1 -2h14l1 1v5',
-    'M108 150l-2 2 M61 121l-4 -4 M63 115l-1 -1 M96 80v-4l-6 -7l1 -9l-3 -3l-6 -2l-8 2l-17 -1l-4 2 M70 86v-2 M95 150v5 M48 126h-2 M114 151v-1l6 1 M109 90h-3 M96 139l-3 10 M108 125l-1 4l-6 6 M62 87v-6 M105 152l1 -3l2 1 M48 126l6 10l8 8l3 5 M94 89l1 1l-4 6l-9 7l-2 1l-5 -5 M87 131l4 -6 M108 150l5 1 M56 117l-1 3 M75 114l17 -6 M67 153l-1 -4 M97 132l-13 5h-8l-14 -5 M50 76v6 M20 137l6 -3l6 -2 M114 152l6 1v-1 M48 125l2 -8l4 -5 M111 125l-1 6l-10 11l-4 8 M105 90l1 -6l1 -4 M99 108l-1 -3 M99 108l3 1l5 4l3 7l1 4 M114 125l2 -1l8 2l4 5 M114 125h-2 M114 125v11l-2 7l4 3l8 1l1 -1l3 -14 M72 108l-4 -2h-7l-2 1l1 3l3 1h6 M68 155v-2 M95 150h-1 M104 154l1 -1 M50 82l6 -1l2 2 M109 90l1 -2v-6l-2 -2 M75 132l-5 -4 M107 122l-4 -5 M53 152v-2l-2 -1l-9 3h-3l-2 1 M53 152l-4 2 M53 152l2 1 M62 132l-2 -6l1 -4 M62 132v4 M67 153l-2 1 M57 105l4 -4h6l7 3l3 2 M60 90l-3 3l2 3h11l2 -1v-2l-2 -2 M70 77l10 -1l5 1 M98 132l1 -4v-19 M109 91v1l-3 2 M65 156v-2 M104 95l-2 -1l1 -12l3 -4 M104 95l1 -1 M104 95l-2 3l-3 1 M105 91v3 M60 76l-10 -1 M98 104l1 -5 M65 149v5 M37 144l3 -2l-2 -2 M66 149l-2 -9 M62 137l-3 -1l-5 -7l-1 -6 M121 152h2l-1 2 M98 132l-2 7 M149 154l-7 -16l-7 -4l-7 -3 M138 139l-5 16 M92 108l6 -3 M53 57l1 -3l3 -5l10 -7l11 -2h7l7 2l7 5l7 9l1 8l-1 12 M55 112l-5 -20v-10 M53 58l-3 17 M32 132l2 10l2 5l10 -2l2 -2l-2 -13v-4 M108 80l-1 -2 M117 142l5 1l1 -2 M11 154l4 -10l5 -6 M83 82h-6 M63 137l1 3 M99 99l-1 -1v-16l4 -6h4 M92 108l-1 4l-15 10h-4h-10 M95 87l-1 -1 M93 150l-1 5 M65 140l1 -1l8 3h9l12 -3 M20 138l2 2l5 15 M57 116l-2 -4 M46 126l-1 -2l-5 1l-7 4l-1 3 M105 153l1 1h5l2 -2',
+    'M52 150l2 2 M99 121l4 -4 M97 115l1 -1 M64 80v-4l6 -7l-1 -9l3 -3l6 -2l8 2l17 -1l4 2 M90 86v-2 M65 150v5 M112 126h2 M46 151v-1l-6 1 M51 90h3 M64 139l3 10 M52 125l1 4l6 6 M98 87v-6 M55 152l-1 -3l-2 1 M112 126l-6 10l-8 8l-3 5 M66 89l-1 1l4 6l9 7l2 1l5 -5 M73 131l-4 -6 M52 150l-5 1 M104 117l1 3 M85 114l-17 -6 M93 153l1 -4 M63 132l13 5h8l14 -5 M110 76v6 M140 137l-6 -3l-6 -2 M46 152l-6 1v-1 M112 125l-2 -8l-4 -5 M49 125l1 6l10 11l4 8 M55 90l-1 -6l-1 -4 M61 108l1 -3 M61 108l-3 1l-5 4l-3 7l-1 4 M46 125l-2 -1l-8 2l-4 5 M46 125h2 M46 125v11l2 7l-4 3l-8 1l-1 -1l-3 -14 M88 108l4 -2h7l2 1l-1 3l-3 1h-6 M92 155v-2 M65 150h1 M56 154l-1 -1 M110 82l-6 -1l-2 2 M51 90l-1 -2v-6l2 -2 M85 132l5 -4 M53 122l4 -5 M107 152v-2l2 -1l9 3h3l2 1 M107 152l4 2 M107 152l-2 1 M98 132l2 -6l-1 -4 M98 132v4 M93 153l2 1 M103 105l-4 -4h-6l-7 3l-3 2 M100 90l3 3l-2 3h-11l-2 -1v-2l2 -2 M90 77l-10 -1l-5 1 M62 132l-1 -4v-19 M51 91v1l3 2 M95 156v-2 M56 95l2 -1l-1 -12l-3 -4 M56 95l-1 -1 M56 95l2 3l3 1 M55 91v3 M100 76l10 -1 M62 104l-1 -5 M95 149v5 M123 144l-3 -2l2 -2 M94 149l2 -9 M98 137l3 -1l5 -7l1 -6 M39 152h-2l1 2 M62 132l2 7 M11 154l7 -16l7 -4l7 -3 M22 139l5 16 M68 108l-6 -3 M107 57l-1 -3l-3 -5l-10 -7l-11 -2h-7l-7 2l-7 5l-7 9l-1 8l1 12 M105 112l5 -20v-10 M107 58l3 17 M128 132l-2 10l-2 5l-10 -2l-2 -2l2 -13v-4 M52 80l1 -2 M43 142l-5 1l-1 -2 M149 154l-4 -10l-5 -6 M77 82h6 M97 137l-1 3 M61 99l1 -1v-16l-4 -6h-4 M68 108l1 4l15 10h4h10 M65 87l1 -1 M67 150l1 5 M95 140l-1 -1l-8 3h-9l-12 -3 M140 138l-2 2l-5 15 M103 116l2 -4 M114 126l1 -2l5 1l7 4l1 3 M55 153l-1 1h-5l-2 -2',
     'M127 114l2 -1 M112 129l1 -3 M93 122h1 M17 153l1 -6l-3 -3l-5 -1 M109 64l1 -2l-2 -11l-8 -9 M112 82v-2 M112 94l11 1l2 5 M90 137l-2 5 M103 130l-5 12v3 M18 133l8 8 M138 130l-1 -5l-1 -15l-10 -10 M125 148l9 -1l6 -3l5 -5 M82 79v2 M116 116l4 2l4 -5l2 1 M55 71h4 M72 142l6 -6 M54 96h-3l-1 -2 M8 146l2 -3 M115 113l-1 -1l-2 -5 M56 58l6 -12l8 -5l1 -2 M110 98l-1 -2 M58 105v-7 M48 74l-2 4l-1 6l2 7l3 2 M49 72l1 -10l1 -1 M52 58v2 M110 107l-4 2 M122 137v-2l-8 -9 M31 153l-1 -5l-4 -7 M88 40l4 1l2 3l1 5 M90 75h3l1 1 M100 50l1 -2 M108 96l-2 2l-2 8l1 3 M100 43v3 M60 97l-2 1 M41 122l5 -2 M41 122l-6 2 M41 122l6 7 M68 63l1 3l-4 6l-1 4 M90 88l-3 4 M91 137l4 3 M62 51l3 -1h4 M58 112l7 8l15 10 M72 142l-4 -11 M34 125l-6 2 M56 58l-1 2 M70 143l-15 -11l-8 -12 M82 154l1 -11 M112 80v-4l-3 -1 M101 65l-9 1l-12 -2 M100 42l-5 -4l-9 -2l-14 2 M78 136l5 6 M151 150l-5 -11 M18 132l4 -2 M100 51h-2 M109 75l-1 -2 M52 58h3 M111 106l-1 -8 M111 107h1 M125 148l1 6 M95 76l5 -2l7 -1 M55 61h-3 M57 112l-1 1l1 5l11 12 M61 97l3 -11l-1 -10 M110 85h1 M139 130l3 1l3 7 M67 60v3 M42 154v-5l1 -1h20l2 5 M109 89l2 1 M57 106h-3l-4 4l-3 10 M49 72l-3 -4v-6l1 -3l4 -5 M116 113l4 -7h4l6 1 M122 137l-18 -7 M122 137v6l3 5 M54 72l1 -1 M54 72h-4 M54 72l2 4l2 6v8l-4 6 M90 76v3 M98 51l-1 -1 M98 51l-6 2l-8 -4h-6 M87 106l3 -2 M49 74l3 3l2 6v7l-2 2l-2 1 M109 75l-1 5 M102 64l-2 -1l-4 -1l-13 -1 M87 130l5 -8 M87 130l-6 1 M87 130l3 6 M103 130v-6 M78 48l-5 -2l-5 1 M28 127l-6 3 M28 127l6 6v2 M100 87l-6 -10 M100 51l6 5l1 7l1 1 M68 131l-2 1l1 4 M109 85l-1 -3 M61 97l2 8l5 6l14 10l10 1 M101 84l1 -4 M108 89l-1 5l1 1 M95 122l3 -3 M102 111l3 -2 M111 80h-3 M35 125l6 7 M116 113v3 M52 58v-4 M91 154l-3 -11 M80 82h2 M110 98l8 2 M57 98l-3 -1 M123 137l4 1l6 -1l5 -4v-3 M108 88l1 -2 M78 49l-6 2l-5 5 M90 79l4 -2 M90 79l-1 5l-2 3l-9 1l-6 -3l-1 -9 M87 142h-4 M71 38l-5 1l-7 3l-7 8l-1 4 M118 100h2h5 M118 100l-6 7 M66 60h-2 M109 129l-1 -3 M94 113h-7 M55 61l1 3l-1 6 M102 79l-2 1 M95 122l1 2v16 M108 82h3 M22 130l7 7 M99 94l1 -6 M99 94l-2 2h-6l-4 -3 M99 94l3 9 M91 49l-4 -4l-7 -3 M58 106v6 M80 131l-2 5 M111 94v-3 M72 118v1 M65 56h2 M108 88h-8 M112 84v-1 M65 76h5 M74 154l-2 -11 M122 154l-2 -8l-15 1l-1 6 M67 59v-3 M102 111l-2 2l-1 5 M71 76l2 -2l5 -2l7 1l4 2 M98 151v2l-2 -1v-11 M127 115l-3 10v5 M84 78l-1 1 M102 79h2 M103 123l-4 -4 M51 131l-24 10 M86 93l-5 4l-3 8 M112 85v1v4 M109 95l2 -1 M108 73v-9 M112 118l-3 -6l-3 -2 M112 118l2 8 M108 126l-5 -3 M82 79l-6 -1 M66 89l6 8l1 9 M90 104l-1 -1l-4 1l-1 3l4 2l4 1l4 -2l-2 -4 M90 104h4 M94 104l3 -1 M10 142l2 -4l5 -5 M112 118l3 -2 M61 69l-2 2 M113 126h-4 M61 66l6 -3 M59 72l4 4',
     'M46 123l1 9l1 2l-1 2 M109 91l11 10l4 7 M69 44l-1 1 M28 148l27 -12 M54 62l-3 2 M63 83l3 -2l5 1 M18 153v-5v-2h-2 M55 89v-5 M55 89l-3 1 M55 89l1 8 M119 145v2 M54 69l-2 2 M99 122h2 M58 54h3 M82 82l1 6 M96 112h-1 M96 112l2 2v7 M124 108h-2l-6 -2 M112 124l-2 -1l-2 1 M105 113l-5 -3 M108 83l-3 1 M70 53l3 1 M113 122l-1 -4l1 -2l5 1 M68 87l2 -1 M114 139l-4 -5l-2 -8 M106 114v2 M114 139l2 3l1 2 M108 78l-1 -6 M109 78l1 2v6l-1 4 M51 78l1 -7 M55 83l3 -15l-1 -6l4 -7 M78 52l2 -5l6 -3 M78 52l-2 1 M100 110l1 -4 M39 126l-7 3 M99 51l-3 -1 M104 90v3 M74 91l-3 3l1 3h4l2 2h3l3 -2h3 M131 136l-1 -3v-4 M88 113l6 -1 M59 109l-4 4l-3 8 M51 64l-1 -4l2 -7l6 -5 M51 64l1 7 M103 68l2 3h2 M88 86l4 1l2 -1 M46 137l-5 1 M146 146l-4 2 M37 140l4 -2 M138 133l-2 6 M20 135l2 -3l4 -1 M91 52l5 -2 M56 97l4 12 M103 94v4 M114 139l-2 1l-4 -2 M86 134l4 -8 M46 123l-7 3 M84 111h-8v1 M26 131l6 -2 M117 145h1 M101 106v-4l2 -4 M118 123l-2 6l1 6 M92 138l-2 8v5 M98 55l3 7 M91 151l3 -7l9 -9l4 -9 M91 151l1 2 M91 82h-3 M71 67l6 1h10 M66 88l-2 -2 M98 122l-3 6l-3 9 M62 112l4 4 M60 109l1 3 M70 53l-2 -4 M20 135l5 18 M56 97l-3 -2l-2 -5 M64 103l-5 -10 M146 146l-4 -10l-4 -3 M96 137l3 -6 M118 122l1 -2 M54 83l-2 -4 M108 91l-3 -1 M51 89l-2 -5v-4l2 -1 M60 132l4 6 M98 55l3 -1 M104 94l2 3 M131 137l-3 4l-9 4 M105 89v-5 M58 48l5 -6l13 -4h10l10 4l4 5 M58 48l3 2 M87 97l4 4l2 4 M67 139l4 15 M138 132l-3 -2l-5 -1 M116 105l-4 -5l-5 -2 M68 154l-2 -10l-10 -10l-4 -9v-3 M136 141v-2 M92 82l6 1 M106 98h-3 M20 135l-4 3l-6 14 M66 116l2 -2 M146 146l4 7 M117 123h-3 M70 98l-4 6v4h2l2 -2h4 M92 137l-8 3h-8l-9 -3 M106 117l-4 3 M98 55l-7 -3 M108 135v2 M46 123l5 -2 M66 139l-2 1 M116 106h-6l-4 7 M101 106l4 -2l2 -6 M132 137l3 2 M136 142l-6 6l-12 4 M62 66l5 -3 M106 118l2 6 M85 91l2 3v2 M118 154v-2 M74 77l-12 -1h-2l-2 3 M50 134h3 M106 64l-4 -2 M74 54l3 2h5l9 -4 M104 83l-1 -1l-2 -11v-9 M104 83l4 -5 M94 112v4l-6 5l-6 2l-9 -1l-7 -6 M91 83v1 M65 69h-3 M41 138l-2 -12 M67 137l-2 -7l-5 -8l1 -9 M69 53h-5l-2 1 M142 149l2 5 M26 132v8l2 4h2l4 -3l-2 -12 M90 107l-3 -1 M107 71l1 -12l-3 -8l-5 -4 M73 133l-5 -8 M96 102l1 -5l3 -3l4 -1 M136 142l5 6 M100 47l-4 2 M106 116l6 -5l10 1 M117 152l-1 -4l1 -3 M107 137l-3 -1 M86 105l-1 -1l-6 -1l-3 1l-2 2 M68 113l3 1 M74 106l2 1l10 -1 M88 154l2 -3 M77 82l-1 6 M99 77l-3 -2l-14 2 M74 54v-7l1 -3l3 -3 M96 112l3 -2 M125 108l4 4l1 17'
     ]),
     android: 'M94 108l1 2 M98 110l9 -18 M98 110h-3 M98 110v2 M38 143l-1 -2 M38 143l16 -5 M38 143l-1 11 M68 110l-4 -8l-6 -8l-3 -8l-1 -18l2 -3v-7 M70 114l1 -2 M69 110l1 2 M103 58l3 10l-1 16l-2 9l-7 9l-2 6 M62 113l-2 1v4l-1 2 M50 135l-1 -7l1 -4 M97 46l-2 4l8 7 M95 110l-5 4 M51 124l2 11 M50 136l-13 5 M71 126h-1l-2 -1l3 -1 M110 126h-1 M87 127l5 -3 M113 137l-3 -1 M113 137h3l3 3 M113 137l-1 1 M98 113l-4 5l-10 4l-1 11 M68 110l-1 2 M62 112v-1 M101 120l7 2 M67 112l-5 -2 M107 55l-3 2 M50 123l-2 -2l-12 5l-2 3 M94 41l4 2l6 5l3 6 M109 122v4 M57 57l8 -7l-1 -2 M108 148h1 M87 73l4 4l1 5l-2 5l-4 3l-5 2h-4l-4 -2l-3 -3l-2 -3v-7l5 -6l3 -2l8 1l3 2 M40 153v-2 M59 120l1 4l5 6l9 3h3 M53 93l9 17 M34 130l1 7l2 4 M120 140l2 1 M77 50h6 M94 41l-7 -3h-11l-6 1l-4 2 M53 92l-3 -22 M51 123l7 -3 M56 57h-1 M126 130l-1 -3l-2 -2l-11 -4l-3 1 M126 130l11 4l3 3l8 17 M126 130l-4 11 M68 154l-2 -2l-1 -4l-11 -10 M98 113l3 7 M122 141l1 13 M89 84l-8 -4 M112 138h-2l-2 3l2 4 M106 144l-6 9 M81 80l6 -7 M94 41l-4 11l-4 2h-14l-4 -6l-2 -7 M107 55l2 4l1 12 M77 133l-1 -11l-10 -4l-4 -5 M77 133l5 1 M51 135h2 M109 134l1 -6 M34 130l-6 1l-8 5l-4 9l-3 9 M67 112l3 2 M111 72l2 2v12l-2 4l-3 2 M89 110l-3 -4h-12l-3 6 M101 120l-1 4l-5 5l-12 5 M136 137l-5 16 M54 138l-1 -3 M110 145l3 -1l5 2 M110 72l-1 1l-2 19 M90 114l-1 -4 M90 114l-2 2l-4 2h-10l-4 -4 M119 141l-1 5 M108 126l-4 15l-10 12l-2 1 M110 148l7 2l1 -4 M112 139l6 2 M29 153l-5 -16 M122 132v-1 M89 110l4 -2 M110 148v-3 M53 93h-2l-3 -3l-1 -6l-1 -10l2 -2l2 -2 M50 70l2 -12l2 -7l7 -7l5 -3 M94 95l6 -9v-7l-2 -8l-6 -7l-7 -3l-7 -1l-8 3l-6 5l-4 7v8l1 6l7 8l6 3l8 1l7 -2 M96 78l-4 -7l-5 -5l-6 -1h-6l-5 3l-5 6l-1 11l4 5l3 4l7 2h4l8 -3l3 -4l3 -5'
   }),
   sys: Object.freeze({
-    DOCK_RADAR: '<circle cx="32" cy="30" r="14"/><circle cx="32" cy="30" r="7" stroke-dasharray="2 2"/>'
-      + '<path d="M32 14v32M16 30h32M11 22h-3v16h3M53 22h3v16h-3"/><circle cx="37" cy="25" r="2" class="av-fill-accent av-pulse"/>',
-    RELAY_DISH: '<path d="M16 52h16M24 52v-9M18 43h12"/><path d="M21 39c-5-7-3-17 4-22l15 15c-5 7-15 9-22 4z"/>'
-      + '<path d="M33 27l9-9"/><circle cx="43" cy="17" r="1.8" class="av-fill-accent"/>'
-      + '<path d="M43 24c4 1 6 3 7 7M46 19c6 1 9 5 10 11" stroke-dasharray="2 2" class="av-pulse"/>',
-    ERP_LEDGER: '<circle cx="22" cy="25" r="8"/><circle cx="22" cy="25" r="2.5"/><circle cx="42" cy="25" r="8"/><circle cx="42" cy="25" r="2.5"/>'
-      + '<path d="M22 17h20M26 33h12M13 51v-6M18 51v-9M23 51v-4M28 51v-11M37 43h14M37 47h11M37 51h14"/>',
-    THERM_PROBE: '<path d="M22 16v21a6 6 0 1 0 8 0V16a4 4 0 0 0-8 0z"/><circle cx="26" cy="42" r="2.6" class="av-fill-accent av-pulse"/>'
-      + '<path d="M26 24v15M35 20h5M35 26h7M35 32h5"/><path d="M35 46l4-5 4 7 4-9 5 7"/>',
-    SERVER_RACK: '<rect x="13" y="14" width="22" height="38" rx="2"/><path d="M13 26h22M13 38h22"/>'
-      + '<circle cx="18" cy="20" r="1.3" class="av-fill-accent"/><circle cx="18" cy="32" r="1.3" class="av-fill-accent"/><circle cx="18" cy="44" r="1.3" class="av-fill-accent av-pulse"/>'
-      + '<path d="M23 20h8M23 32h8M23 44h8M40 20h11M40 25h8M40 33h11v11H40zM43 38h5"/>',
-    ID_VAULT: '<rect x="30" y="30" width="18" height="16" rx="2"/><path d="M34 30v-4a5 5 0 0 1 10 0v4"/>'
-      + '<circle cx="39" cy="37" r="1.8" class="av-fill-accent av-pulse"/><path d="M39 39v4"/>'
-      + '<path d="M13 27l10-10 9 9-10 10zM18 24l4 4"/><path d="M13 48h12M13 52h8"/>',
-    SCADA_GRID: '<rect x="11" y="15" width="42" height="26" rx="2"/>'
-      + '<path d="M13 28h7l3-7 4 14 4-17 4 19 3-9h13" class="av-pulse"/>'
-      + '<path d="M12 49c3-4 6-4 9 0s6 4 9 0 6-4 9 0 6 4 9 0M46 46v7M50 45v8"/>',
-    HYDRO_GAUGE: '<circle cx="24" cy="30" r="12"/><circle cx="24" cy="30" r="9" stroke-dasharray="2 3"/>'
-      + '<path d="M24 30l6-6" class="av-pulse"/><circle cx="24" cy="30" r="1.8" class="av-fill-accent"/>'
-      + '<path d="M40 22h12M46 22v8M39 36h14v8H39zM37 34v12M55 34v12M14 48l4-6 4 6z"/>',
-    AVIONICS_HUD: '<path d="M14 20v24M50 20v24M24 22h16M27 28h10M20 33h8l4 4 4-4h8M27 40h10M24 46h16"/>'
-      + '<path d="M32 14l-3 4h6z" class="av-fill-accent"/>',
-    BIO_SEAL: '<path d="M22 39V25a2 2 0 0 1 4 0v9M26 23a2 2 0 0 1 4 0v11M30 24a2 2 0 0 1 4 0v10M34 27a2 2 0 0 1 4 0v11c0 6-4 10-9 10s-9-4-9-9v-5a2 2 0 0 1 2-2"/>'
-      + '<path d="M12 33h28" class="av-pulse"/><rect x="43" y="18" width="10" height="12" rx="1"/><path d="M45 42l4-3 4 3v5c0 3-2 5-4 6-2-1-4-3-4-6z"/>',
-    KLAXON_ALERT: '<path d="M22 46h20l-2-18a8 8 0 0 0-16 0zM19 46h26v4H19z"/>'
-      + '<circle cx="32" cy="35" r="3.2" class="av-fill-accent av-pulse"/>'
-      + '<path d="M32 13v5M19 18l4 3M45 18l-4 3M13 33h5M46 33h5" class="av-pulse"/>'
+    DOCK_RADAR: '<path d="M36 28 L124 28 L132 36 L132 112 L124 120 L36 120 L28 112 L28 36 Z M28 60 L35 60 L35 88 L28 88 M132 60 L125 60 L125 88 L132 88 M32 124 L128 124 L130 126 L130 136 L128 138 L32 138 L30 136 L30 126 Z M37 135 L37 130 M43.5 135 L43.5 126 M50 135 L50 128 M56.5 135 L56.5 125 M63 135 L63 131 M69.5 135 L69.5 127" class="av-sys-main"/><path d="M113 74 L118 74 M114.8 83.3 L116.7 83.8 M111.2 92 L112.9 93 M104.6 98.6 L106.9 100.9 M98 105.2 L99 106.9 M89.3 108.8 L89.8 110.7 M80 107 L80 112 M70.7 108.8 L70.2 110.7 M62 105.2 L61 106.9 M55.4 98.6 L53.1 100.9 M48.8 92 L47.1 93 M45.2 83.3 L43.3 83.8 M47 74 L42 74 M45.2 64.7 L43.3 64.2 M48.8 56 L47.1 55 M55.4 49.4 L53.1 47.1 M62 42.8 L61 41.1 M70.7 39.2 L70.2 37.3 M80 41 L80 36 M89.3 39.2 L89.8 37.3 M98 42.8 L99 41.1 M104.6 49.4 L106.9 47.1 M111.2 56 L112.9 55 M114.8 64.7 L116.7 64.2 M42 74 L73.5 74 M86.5 74 L118 74 M80 36 L80 67.5 M80 80.5 L80 112 M80 74 L93.9 39.7 M55 57 L65 57 L65 67 L55 67 Z M80 129 L122 129 M80 134 L111 134" class="av-sys-fine"/><path d="M80 74 L107.5 49.2 M97 52 L102 57 L97 62 L92 57 Z" class="av-sys-main av-pulse"/><circle cx="35" cy="35" r="2.2" class="av-sys-fine"/><circle cx="125" cy="35" r="2.2" class="av-sys-fine"/><circle cx="35" cy="113" r="2.2" class="av-sys-fine"/><circle cx="125" cy="113" r="2.2" class="av-sys-fine"/><circle cx="80" cy="74" r="38" class="av-sys-main"/><circle cx="80" cy="74" r="28" class="av-sys-fine"/><circle cx="80" cy="74" r="17" class="av-sys-fine"/><circle cx="80" cy="74" r="6.5" class="av-sys-fine"/><circle cx="97" cy="57" r="2.2" class="av-fill-accent av-pulse"/><circle cx="60" cy="62" r="2.1" class="av-fill-accent"/><circle cx="95" cy="90" r="2" class="av-fill-accent"/><circle cx="122" cy="134" r="2" class="av-fill-accent av-pulse"/>',
+    RELAY_DISH: '<path d="M28 124 L86 124 L88 126 L88 135 L86 137 L28 137 L26 135 L26 126 Z M42 124 L49 92 L65 92 L72 124 M34.3 108.1 A21 36 45 0 1 85.1 57.3 M65.5 79.5 L97 48 M47 50 L97 48 M95 98 L97 48 M97 109 L127 109 L130 112 L130 134 L127 137 L97 137 L94 134 L94 112 Z" class="av-sys-main"/><path d="M33 130.5 L52 130.5 M58 127 L80 127 L80 134 L58 134 Z M45 112 L69 112 M47 102 L67 102 M42 124 L67 102 M72 124 L47 102 M65.5 79.5 L80.2 83.2 M65.5 79.5 L59.5 98.5 M65.5 79.5 L45.5 99.5 M65.5 79.5 L46.5 85.5 M65.5 79.5 L61.8 64.8 M65.5 79.5 L82.5 49.5 M65.5 79.5 L96.5 48.5 M65.5 79.5 L95.5 62.5 M100 116 L124 116 M100 122 L119 122 M100 128 L124 128 M100 133 L114 133" class="av-sys-fine"/><path d="M100.7 36.6 A12 12 0 0 1 108.5 44.7 M103.2 29 A20 20 0 0 1 116.2 42.5 M105.7 21.4 A28 28 0 0 1 123.9 40.3" class="av-sys-main av-pulse"/><circle cx="76" cy="130.5" r="2" class="av-fill-accent av-pulse"/><circle cx="57" cy="88" r="7" class="av-sys-main"/><circle cx="57" cy="88" r="2.4" class="av-fill-accent"/><ellipse cx="71" cy="74" rx="13" ry="36" transform="rotate(45 71 74)" class="av-sys-main"/><ellipse cx="68" cy="77" rx="8.5" ry="23" transform="rotate(45 68 77)" class="av-sys-fine"/><ellipse cx="65.5" cy="79.5" rx="4" ry="11" transform="rotate(45 65.5 79.5)" class="av-sys-fine"/><circle cx="97" cy="48" r="4.5" class="av-sys-main"/><circle cx="97" cy="48" r="2.2" class="av-fill-accent av-pulse"/>',
+    ERP_LEDGER: '<path d="M34 28 L126 28 L132 34 L132 132 L126 138 L34 138 L28 132 L28 34 Z M28 82 L132 82 M28 119 L132 119 M49 67 L58 73 L102 73 L111 67 M73 68 L87 68 L88 69 L88 74 L87 75 L73 75 L72 74 L72 69 Z M37 88 L81 88 L83 90 L83 111 L81 113 L37 113 L35 111 L35 90 Z M91 88 L123 88 L125 90 L125 111 L123 113 L91 113 L89 111 L89 90 Z" class="av-sys-main"/><path d="M37 34 L123 34 L126 37 L126 73 L123 76 L37 76 L34 73 L34 37 Z M61.9 55.2 L68 58.8 M54.1 55.2 L48 58.8 M58 48.5 L58 41.5 M105.9 55.2 L112 58.8 M98.1 55.2 L92 58.8 M102 48.5 L102 41.5 M40 103 L43.8 103 L43.8 110 L40 110 Z M46.5 98 L50.3 98 L50.3 110 L46.5 110 Z M53 101 L56.8 101 L56.8 110 L53 110 Z M59.5 95 L63.3 95 L63.3 110 L59.5 110 Z M66 97 L69.8 97 L69.8 110 L66 110 Z M72.5 92 L76.3 92 L76.3 110 L72.5 110 Z M94 93 L120 93 M94 98.5 L120 98.5 M94 104 L120 104 M94 109.5 L120 109.5 M36 124 L42.5 124 L42.5 133 L36 133 Z M36 128.5 L42.5 128.5 M46 124 L52.5 124 L52.5 133 L46 133 Z M46 128.5 L52.5 128.5 M56 124 L62.5 124 L62.5 133 L56 133 Z M56 128.5 L62.5 128.5 M66 124 L72.5 124 L72.5 133 L66 133 Z M66 128.5 L72.5 128.5 M76 124 L82.5 124 L82.5 133 L76 133 Z M76 128.5 L82.5 128.5 M86 124 L92.5 124 L92.5 133 L86 133 Z M86 128.5 L92.5 128.5" class="av-sys-fine"/><path d="M40 104 L46.5 98 L53 101 L59.5 94 L66 96 L76 91" class="av-sys-main av-pulse"/><circle cx="58" cy="53" r="16" class="av-sys-main"/><circle cx="58" cy="53" r="11.5" class="av-sys-fine"/><circle cx="58" cy="53" r="4.5" class="av-sys-main"/><circle cx="102" cy="53" r="16" class="av-sys-main"/><circle cx="102" cy="53" r="11.5" class="av-sys-fine"/><circle cx="102" cy="53" r="4.5" class="av-sys-main"/><circle cx="80" cy="71.5" r="2" class="av-fill-accent av-pulse"/><circle cx="101" cy="128.5" r="2.1" class="av-fill-accent"/><circle cx="108.5" cy="128.5" r="2.1" class="av-fill-accent"/><circle cx="116" cy="128.5" r="2.1" class="av-fill-accent"/><circle cx="123.5" cy="128.5" r="2.1" class="av-fill-accent av-pulse"/>',
+    THERM_PROBE: '<path d="M33 30 L61 30 L66 35 L66 133 L61 138 L33 138 L28 133 L28 35 Z M42 42 L42 104 M52 42 L52 104 M42 42 A5 5 0 0 1 52 42 M52.4 103.8 A11.5 11.5 0 1 1 41.6 103.8 M38 35 L56 35 L57 36 L57 39.5 L56 40.5 L38 40.5 L37 39.5 L37 36 Z M76 30 L128 30 L132 34 L132 90 L128 94 L76 94 L72 90 L72 34 Z M76 100 L128 100 L132 104 L132 134 L128 138 L76 138 L72 134 L72 104 Z" class="av-sys-main"/><path d="M36.5 46 L42 46 M52 46 L57.5 46 M38.8 52 L42 52 M52 52 L55.2 52 M38.8 58 L42 58 M52 58 L55.2 58 M36.5 64 L42 64 M52 64 L57.5 64 M38.8 70 L42 70 M52 70 L55.2 70 M38.8 76 L42 76 M52 76 L55.2 76 M36.5 82 L42 82 M52 82 L57.5 82 M38.8 88 L42 88 M52 88 L55.2 88 M38.8 94 L42 94 M52 94 L55.2 94 M36.5 100 L42 100 M52 100 L57.5 100 M80 37 L124 37 L126 39 L126 76 L124 78 L80 78 L78 76 L78 39 Z M78 48 L126 48 M78 67 L126 67 M88 37 L88 78 M98 37 L98 78 M108 37 L108 78 M118 37 L118 78 M78 86 L110 86 M79 107 L108 107 M79 113 L108 113 M79 119 L108 119 M79 125 L108 125 M79 131 L108 131 M112.5 119 L125.5 119 M115.8 113.4 L122.2 124.6 M122.2 113.4 L115.8 124.6" class="av-sys-fine"/><path d="M47 58 L47 110 M80 64 L87 62 L94 59 L100 50 L106 41 L113 44 L119 40 L124 43" class="av-sys-main av-pulse"/><circle cx="47" cy="114" r="5.8" class="av-fill-accent av-pulse"/><circle cx="120" cy="86" r="2.4" class="av-fill-accent av-pulse"/><circle cx="119" cy="119" r="8.5" class="av-sys-main"/>',
+    SERVER_RACK: '<path d="M34 37 L96 37 L96 137 L34 137 Z M34 37 L56 26 L118 26 L96 37 Z M96 37 L118 26 L118 126 L96 137 Z M40 42 L90 42 L91 43 L91 55.5 L90 56.5 L40 56.5 L39 55.5 L39 43 Z M40 60 L90 60 L91 61 L91 73.5 L90 74.5 L40 74.5 L39 73.5 L39 61 Z M40 78 L90 78 L91 79 L91 91.5 L90 92.5 L40 92.5 L39 91.5 L39 79 Z M40 96 L90 96 L91 97 L91 109.5 L90 110.5 L40 110.5 L39 109.5 L39 97 Z M40 114 L90 114 L91 115 L91 127.5 L90 128.5 L40 128.5 L39 127.5 L39 115 Z M118 118 L131 118 L131 137" class="av-sys-main"/><path d="M47 34 L60 28 M60 34 L73 28 M73 34 L86 28 M86 34 L99 28 M101 44 L113 38 M101 50 L113 44 M101 56 L113 50 M101 62 L113 56 M101 68 L113 62 M101 74 L113 68 M101 94 L113 88 M101 100 L113 94 M101 106 L113 100 M101 112 L113 106 M101 118 L113 112 M101 124 L113 118 M43 44.5 L43 54 M87 44.5 L87 54 M48 44.5 L52.5 44.5 L52.5 54 L48 54 Z M54.5 44.5 L59 44.5 L59 54 L54.5 54 Z M61 44.5 L65.5 44.5 L65.5 54 L61 54 Z M67.5 44.5 L72 44.5 L72 54 L67.5 54 Z M43 62.5 L43 72 M87 62.5 L87 72 M48 62.5 L52.5 62.5 L52.5 72 L48 72 Z M54.5 62.5 L59 62.5 L59 72 L54.5 72 Z M61 62.5 L65.5 62.5 L65.5 72 L61 72 Z M67.5 62.5 L72 62.5 L72 72 L67.5 72 Z M43 80.5 L43 90 M87 80.5 L87 90 M48 80.5 L52.5 80.5 L52.5 90 L48 90 Z M54.5 80.5 L59 80.5 L59 90 L54.5 90 Z M61 80.5 L65.5 80.5 L65.5 90 L61 90 Z M67.5 80.5 L72 80.5 L72 90 L67.5 90 Z M43 98.5 L43 108 M87 98.5 L87 108 M48 101.5 L74 101.5 M48 105.5 L74 105.5 M43 116.5 L43 126 M87 116.5 L87 126 M48 119.5 L74 119.5 M48 123.5 L74 123.5 M118 123 L126 123 L126 137" class="av-sys-fine"/><circle cx="81.5" cy="49.2" r="2" class="av-fill-accent"/><circle cx="81.5" cy="67.2" r="2" class="av-fill-accent av-pulse"/><circle cx="81.5" cy="85.2" r="2" class="av-fill-accent"/><circle cx="81.5" cy="103.2" r="2" class="av-fill-accent"/><circle cx="81.5" cy="121.2" r="2" class="av-fill-accent av-pulse"/>',
+    ID_VAULT: '<path d="M40 32 L106 32 L118 44 L118 118 L106 130 L40 130 L28 118 L28 44 Z M100 81 L108.5 81 M91.8 100.8 L97.8 106.8 M72 109 L72 117.5 M52.2 100.8 L46.2 106.8 M44 81 L35.5 81 M52.2 61.2 L46.2 55.2 M72 53 L72 44.5 M91.8 61.2 L97.8 55.2 M72 75.5 L72 61.5 M76.8 83.8 L88.9 90.8 M67.2 83.8 L55.1 90.8 M118 48 L128 48 M118 70 L128 70 M118 92 L128 92 M118 114 L128 114 M25 48 L30 48 L31 49 L31 63 L30 64 L25 64 L24 63 L24 49 Z M25 98 L30 98 L31 99 L31 113 L30 114 L25 114 L24 113 L24 99 Z" class="av-sys-main"/><path d="M40 136 L104 136 M50 140 L94 140" class="av-sys-fine"/><circle cx="72" cy="81" r="37" class="av-sys-main"/><circle cx="72" cy="81" r="28" class="av-sys-main"/><circle cx="72" cy="81" r="21" class="av-sys-fine"/><circle cx="72" cy="81" r="12.5" class="av-sys-main"/><circle cx="72" cy="61.5" r="2.6" class="av-sys-fine"/><circle cx="88.9" cy="90.8" r="2.6" class="av-sys-fine"/><circle cx="55.1" cy="90.8" r="2.6" class="av-sys-fine"/><circle cx="72" cy="81" r="5.5" class="av-sys-main av-pulse"/><circle cx="72" cy="81" r="2.5" class="av-fill-accent av-pulse"/><circle cx="132" cy="48" r="3.2" class="av-sys-main"/><circle cx="132" cy="48" r="1.7" class="av-fill-accent av-pulse"/><circle cx="132" cy="70" r="3.2" class="av-sys-main"/><circle cx="132" cy="92" r="3.2" class="av-sys-main"/><circle cx="132" cy="92" r="1.7" class="av-fill-accent av-pulse"/><circle cx="132" cy="114" r="3.2" class="av-sys-main"/>',
+    SCADA_GRID: '<path d="M33 30 L127 30 L132 35 L132 131 L127 136 L33 136 L28 131 L28 35 Z M36 36 L124 36 L126 38 L126 83 L124 85 L36 85 L34 83 L34 38 Z M44 101 L40.5 96.8 M64 101 L67.9 97.1 M84 101 L89.2 102.9 M99 91 L124 91 L126 93 L126 113 L124 115 L99 115 L97 113 L97 93 Z M109 103 L115 98.5 M34 120 L126 120" class="av-sys-main"/><path d="M49 36 L49 85 M64 36 L64 85 M79 36 L79 85 M94 36 L94 85 M109 36 L109 85 M34 48 L126 48 M34 60.5 L126 60.5 M34 73 L126 73 M39.5 112 L48.5 112 M59.5 112 L68.5 112 M79.5 112 L88.5 112 M100 97 L109 97 M115 97 L123 97 M100 103 L109 103 M115 103 L123 103 M100 109 L109 109 M115 109 L123 109 M38 125 L44.5 125 L44.5 131.5 L38 131.5 Z M49 125 L55.5 125 L55.5 131.5 L49 131.5 Z M60 125 L66.5 125 L66.5 131.5 L60 131.5 Z M71 125 L77.5 125 L77.5 131.5 L71 131.5 Z M82 125 L88.5 125 L88.5 131.5 L82 131.5 Z M93 125 L99.5 125 L99.5 131.5 L93 131.5 Z M104 125 L110.5 125 L110.5 131.5 L104 131.5 Z" class="av-sys-fine"/><path d="M36 60.5 L44 60.5 L49 47 L54 74 L60 49 L65 72 L71 41 L76 80 L82 44 L87 75 L93 54 L98 66 L104 58 L110 63 L116 60.5 L124 60.5" class="av-sys-main av-pulse"/><circle cx="44" cy="101" r="7.2" class="av-sys-main"/><circle cx="64" cy="101" r="7.2" class="av-sys-main"/><circle cx="84" cy="101" r="7.2" class="av-sys-main"/><circle cx="112" cy="103" r="2" class="av-fill-accent av-pulse"/><circle cx="121" cy="128.2" r="2.3" class="av-fill-accent av-pulse"/>',
+    HYDRO_GAUGE: '<path d="M57.7 66.8 L81.5 54.1 M58.5 96 L67.5 96 L67.5 112 L58.5 112 Z M26 112 L134 112 M26 130 L134 130 M36 107 L40.5 107 L41.5 108 L41.5 134 L40.5 135 L36 135 L35 134 L35 108 Z M83 107 L87.5 107 L88.5 108 L88.5 134 L87.5 135 L83 135 L82 134 L82 108 Z M124 107 L128.5 107 L129.5 108 L129.5 134 L128.5 135 L124 135 L123 134 L123 108 Z M88.5 112 L123 130 L123 112 L88.5 130 Z M102.5 86 L109 86 L109 112 L102.5 112 Z M96 68 L115.5 68 L117.5 70 L117.5 84 L115.5 86 L96 86 L94 84 L94 70 Z M105.8 57 L105.8 68 M93 51 L118.5 51 L120.5 53 L120.5 55 L118.5 57 L93 57 L91 55 L91 53 Z" class="av-sys-main"/><path d="M48.9 78.1 L44.6 82.4 M43.5 75.2 L40.5 77 M41.3 69.8 L37.9 70.7 M43 64 L37 64 M41.3 58.2 L37.9 57.3 M43.5 52.8 L40.5 51 M48.9 49.9 L44.6 45.6 M51.7 44.5 L50 41.5 M57.2 42.3 L56.3 38.9 M63 44 L63 38 M68.8 42.3 L69.7 38.9 M74.2 44.5 L76 41.5 M77.1 49.9 L81.4 45.6 M82.5 52.7 L85.5 51 M84.7 58.2 L88.1 57.3 M83 64 L89 64 M84.7 69.8 L88.1 70.7 M82.5 75.2 L85.5 77 M77.1 78.1 L81.4 82.4 M38.2 107 L38.2 135 M85.2 107 L85.2 135 M126.2 107 L126.2 135 M99 74 L113 74 M99 80 L113 80 M46 116.5 L51.5 121 L46 125.5 M53.5 116.5 L59 121 L53.5 125.5" class="av-sys-fine"/><path d="M82.9 52.5 A23 23 0 0 1 79.3 80.3" class="av-sys-main av-pulse"/><circle cx="63" cy="64" r="32" class="av-sys-main"/><circle cx="63" cy="64" r="26.5" class="av-sys-fine"/><circle cx="63" cy="64" r="4.5" class="av-sys-main"/><circle cx="63" cy="64" r="2.2" class="av-fill-accent av-pulse"/>',
+    AVIONICS_HUD: '<path d="M34 38 L126 38 M80 39 L75.5 45.5 L84.5 45.5 Z M38 49 L44 49 L44 118 L38 118 M122 49 L116 49 L116 118 L122 118 M25 78 L38 78 L44 83.5 L38 89 L25 89 Z M135 78 L122 78 L116 83.5 L122 89 L135 89 Z M52.6 89.3 L71.7 85.3 M88.3 81.7 L107.4 77.7 M111.1 114.6 A44 44 0 0 1 48.9 114.6 M80 129 L76.5 135 L83.5 135 Z" class="av-sys-main"/><path d="M38 38 L38 31.5 M48 38 L48 34.2 M58 38 L58 31.5 M68 38 L68 34.2 M78 38 L78 31.5 M88 38 L88 34.2 M98 38 L98 31.5 M108 38 L108 34.2 M118 38 L118 31.5 M36 54 L44 54 M116 54 L124 54 M36 64 L44 64 M116 64 L124 64 M36 74 L44 74 M116 74 L124 74 M36 84 L44 84 M116 84 L124 84 M36 94 L44 94 M116 94 L124 94 M36 104 L44 104 M116 104 L124 104 M36 114 L44 114 M116 114 L124 114 M60.6 74.1 L59.8 70.4 L71.1 68 M81.8 65.7 L93.1 63.3 L93.9 67.1 M67.6 80.3 L67 77.6 L72.9 76.3 M83.6 74 L89.5 72.8 L90.1 75.5 M69.9 91.5 L70.5 94.2 L76.4 93 M87.1 90.7 L93 89.4 L92.4 86.7 M66.1 99.9 L66.9 103.7 L78.2 101.3 M88.9 99 L100.2 96.6 L99.4 92.9 M111.1 114.6 L115.4 118.9 M102 121.6 L104 125.1 M91.4 126 L92.4 129.9 M80 127.5 L80 133.5 M68.6 126 L67.6 129.9 M58 121.6 L56 125.1 M48.9 114.6 L44.6 118.9" class="av-sys-fine"/><path d="M69 83.5 L75.5 83.5 L80 89 L84.5 83.5 L91 83.5" class="av-sys-main av-pulse"/><circle cx="80" cy="43" r="1.7" class="av-fill-accent"/><circle cx="80" cy="83.5" r="2.1" class="av-fill-accent av-pulse"/>',
+    BIO_SEAL: '<path d="M35 32 L87 32 L94 39 L94 123 L87 130 L35 130 L28 123 L28 39 Z M41.1 66.6 A22 34 0 0 1 81.7 69.4 M82.3 89.8 A22 34 0 0 1 41.9 98 M43.8 76.2 A17.5 27.5 0 0 1 78.4 83.4 M76.2 94.8 A17.5 27.5 0 0 1 44.1 88.1 M51 67.5 A13 21 0 1 1 70.2 95.8 M64.4 101.3 A13 21 0 0 1 48.8 73.8 M53 76 A8.5 14.5 0 1 1 60.3 95.4 M56.8 93.6 A8.5 14.5 0 0 1 52.6 78.5 M58.9 73.9 A4.2 8.2 0 1 1 57.4 85.1 M102 39 L117 32 L132 39 L132 63 L117 76 L102 63 Z M110.5 54 L115 58.5 L124 47.5 M104 86 L130 86 L133 89 L133 127 L130 130 L104 130 L101 127 L101 89 Z" class="av-sys-main"/><path d="M38 37.5 L84 37.5 L88.5 42 L88.5 120 L84 124.5 L38 124.5 L33.5 120 L33.5 42 Z M106.5 42.5 L117 37.5 L127.5 42.5 L127.5 60.5 L117 70 L106.5 60.5 Z M106.5 94 L126.5 94 M106.5 102.5 L120.5 102.5 M106.5 111 L128.5 111 M106.5 119.5 L122.5 119.5" class="av-sys-fine"/><path d="M30 79 L92 79" class="av-sys-main av-pulse"/><circle cx="34.5" cy="79" r="2.1" class="av-fill-accent av-pulse"/><circle cx="87.5" cy="79" r="2.1" class="av-fill-accent av-pulse"/><circle cx="126.5" cy="120" r="2.2" class="av-fill-accent av-pulse"/>',
+    KLAXON_ALERT: '<path d="M38 118 L122 118 L125 121 L125 131 L122 134 L38 134 L35 131 L35 121 Z M46 109 L114 109 L116 111 L116 116 L114 118 L46 118 L44 116 L44 111 Z M52 109 L57 68 M108 109 L103 68 M57 68 A23 20 0 0 1 103 68" class="av-sys-main"/><path d="M44 134 L51 118 M57 134 L64 118 M70 134 L77 118 M83 134 L90 118 M96 134 L103 118 M109 134 L116 118 M56.5 76 L103.5 76 M55 87 L105 87 M53.5 98 L106.5 98 M67 52 L64 109 M93 52 L96 109" class="av-sys-fine"/><path d="M51.9 58.9 L39.2 53 M60.1 48.3 L51.1 37.5 M80 41 L80 27 M99.9 48.3 L108.9 37.5 M108.1 58.9 L120.8 53 M112.6 65.8 A36 36 0 0 1 114.6 90.9 M45.4 90.9 A36 36 0 0 1 47.4 65.8 M121.7 61.6 A46 46 0 0 1 124.2 93.7 M35.8 93.7 A46 46 0 0 1 38.3 61.6" class="av-sys-main av-pulse"/><circle cx="41" cy="126" r="2.2" class="av-sys-fine"/><circle cx="119" cy="126" r="2.2" class="av-sys-fine"/><circle cx="80" cy="83" r="11" class="av-sys-main"/><circle cx="80" cy="83" r="5.5" class="av-fill-accent av-pulse"/>'
   }),
   detectSystemKey(name, mail) {
     const raw = (String(name || '') + ' ' + String(mail?.from || '') + ' ' + String(mail?.subject || '') + ' ' + String(mail?.category || '')).toUpperCase();
@@ -3287,6 +3528,7 @@ const UmbralAvatarEngine = Object.freeze({
     return words.some(w => fem.includes(w));
   },
   render(name, mail) {
+    /* av-s3c:cad11-orient-right */
     const clean = String(name || 'OPERADOR').trim();
     const sid = (typeof state === 'object' && state && state.scenarioId) || '';
     const h = RandomRecipe.hash(clean + '|' + sid);
@@ -3301,15 +3543,15 @@ const UmbralAvatarEngine = Object.freeze({
     }
     if (sysKey && this.sys[sysKey]) {
       const tone = sysKey === 'KLAXON_ALERT' ? 'av-tone-2' : ('av-tone-' + (h % 4));
-      return '<svg viewBox="0 0 64 64" class="v13-avatar-svg is-system ' + tone + '" aria-hidden="true">'
-        + this.frame64 + '<g class="av-sys-group">' + this.sys[sysKey] + '</g></svg>';
+      return '<svg viewBox="0 0 160 160" class="v13-avatar-svg is-system is-sys-cad ' + (sysKey === 'KLAXON_ALERT' ? 'is-klaxon ' : '') + tone + '" aria-hidden="true">'
+        + this.frame160 + '<g class="av-sys-group">' + this.sys[sysKey] + '</g></svg>';
     }
     const female = this.isFemaleName(clean);
     const pool = female ? this.portraits.female : this.portraits.male;
     const dPath = pool[h % pool.length];
-    const flip = ((h >>> 7) & 1) === 1;
     const toneIdx = urgent ? (2 + ((h >>> 4) & 1)) : ((h >>> 4) % 4);
-    const xf = flip ? ' transform="translate(160,0) scale(-1,1)"' : '';
+    const faceLeft = !!(mail && mail.avatarFacing === 'left');
+    const xf = faceLeft ? ' transform="translate(160,0) scale(-1,1)"' : '';
     return '<svg viewBox="0 0 160 160" class="v13-avatar-svg is-portrait av-tone-' + toneIdx + (urgent ? ' is-urgent' : '') + '" aria-hidden="true">'
       + this.frame160
       + '<g class="av-portrait-lines"' + xf + '><path d="' + dPath + '"/></g>'
@@ -5723,6 +5965,7 @@ function switchView(v){
     }
   });
   syncVisualScene(v);
+  if(state.sessionStarted&&typeof SoundEngine==='object'&&typeof SoundEngine.uiTap==='function')SoundEngine.uiTap();
   if(v==='wbs')SessionTrace.present('WBS');
   if(v==='gantt'&&typeof GanttCore==='object')GanttCore.openView();
   if(v==='stage'&&typeof AdventureCore==='object'){
@@ -5754,6 +5997,7 @@ function openQuickDoc(n){
   QuickDocUI.focusBefore=document.activeElement;
   QuickDocUI.current=n;
   state.docsRead.add(n);
+  if(state.sessionStarted&&typeof SoundEngine==='object'&&typeof SoundEngine.uiTap==='function')SoundEngine.uiTap();
   const e=document.getElementById('quick-doc');
   document.getElementById('quick-doc-title').textContent=d.title;
   document.getElementById('quick-doc-body').innerHTML='<div class="doc-paper"><span class="doc-ref">'+d.ref+'</span>'+d.content+'</div>';
@@ -5818,6 +6062,7 @@ function showDoc(n){
   if(state.isFinished||state.isPaused)return;
   if(!syncMainClock())return;
   state.docsRead.add(n);
+  if(state.sessionStarted&&typeof SoundEngine==='object'&&typeof SoundEngine.uiTap==='function')SoundEngine.uiTap();
   [1,2,3,4,5,6].forEach(i=>{
     const b=document.getElementById(`dtab-${i}`);if(b){
       b.classList.toggle('active',i===n);b.setAttribute('aria-pressed',String(i===n));
@@ -5872,6 +6117,9 @@ function openMail(b){
   if(!e)state.openOrder.push(b);
   SessionTrace.present(b);
   SessionTrace.event('mail.opened',{ itemId:b,reopen:e });
+  if(state.sessionStarted&&typeof SoundEngine==='object'&&typeof SoundEngine.dataBurst==='function'){
+    SoundEngine.dataBurst(m.v12Priority==='CRITICA'||m.channelType==='telemetry');
+  }
   document.getElementById('view-inbox').classList.add('mobile-reading');
   renderInbox();
   const d=document.getElementById('mail-reader');
@@ -11786,6 +12034,7 @@ const PERFIL_V4_RAW_DATA={
 
 // [MÓDULO] UMBRALProfile: Módulo del cuestionario psicométrico de 6 bloques y cálculo de dimensiones
 const UMBRALProfile=(()=>{
+  function _profSfx(kind='tap'){/* s4c-profile-audio */if(typeof SoundEngine!=='object'||!SoundEngine)return;if(kind==='ok'&&typeof SoundEngine.success==='function')SoundEngine.success('bid1');else if(kind==='err'&&typeof SoundEngine.error==='function')SoundEngine.error('bid1');else if(typeof SoundEngine.uiTap==='function')SoundEngine.uiTap('bid1');}
   const ESC=s=>String(s??'').replace(/[&<>"']/g,c=>({
     '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
   })[c]);const DIM_FALLBACK_LABELS={
@@ -12224,6 +12473,7 @@ const UMBRALProfile=(()=>{
     return g.responseTimings[id];
   }
   function J(id,v){
+    if(!g.generated)_profSfx('tap');
     const val=Number(v);if(!Number.isInteger(val)||val<1||val>5)return null;const ms=recordTiming(id);g.focusItem=id;g.focusValue=val;const sc=document.getElementById('profile-standalone');g.scrollTop=sc?sc.scrollTop:0;g.responses[id]=val;if(!g.telemetryTesting){
       if(SessionTrace.startedAt!==null&&!SessionTrace.sealed)SessionTrace.response('PROFILE-'+id,'self-report',val,{
         module:'UMBRAL-PERFIL-4.0',layer:'A'
@@ -12234,6 +12484,7 @@ const UMBRALProfile=(()=>{
     return ms;
   }
   function ax(id,v){
+    if(!g.generated)_profSfx('tap');
     const ch=String(v||'').toUpperCase();if(ch!=='A'&&ch!=='B')return null;const ms=recordTiming(id);g.situational[id]=ch;if(!g.telemetryTesting){
       if(SessionTrace.startedAt!==null&&!SessionTrace.sealed)SessionTrace.response('PROFILE-'+id,'forced-choice',ch,{
         module:'UMBRAL-PERFIL-4.0',layer:'B'
@@ -12244,6 +12495,7 @@ const UMBRALProfile=(()=>{
     return ms;
   }
   function aA(i){
+    _profSfx('tap');
     if(g.autoTimer){clearTimeout(g.autoTimer);g.autoTimer=null;}
     const nb=Math.max(0,Math.min(r.length-1,Number(i)||0));
     const bl=r[nb];const items=orderedBlockItems(bl);
@@ -12262,6 +12514,7 @@ const UMBRALProfile=(()=>{
     return U(0);
   }
   function U(miss){
+    _profSfx('ok');
     const nA=j.filter(x=>Object.prototype.hasOwnProperty.call(g.responses,x.id)).length;const nB=l.filter(x=>Object.prototype.hasOwnProperty.call(g.situational,x.id)).length;C();g.partialGenerated=miss>0;g.generated=true;UMBRALSession.profile.snapshot=M();UMBRALSession.profile.status='finished';if(SelectionFlowState.active&&SelectionFlowState.hideProfileScores){
       SelectionFlowState.step='profile-complete';autosaveSession();
     }
@@ -12276,6 +12529,7 @@ const UMBRALProfile=(()=>{
     const b=d.prev;d.el=null;d.key=null;d.prev=null;if(restoreFocus&&b&&b.focus&&document.contains(b))b.focus();
   }
   function aB(miss){
+    _profSfx('err');
     K(false);const d=ae;d.prev=document.activeElement;const c=document.getElementById('profile-standalone');if(c){
       d.inertWas=!!c.inert;c.inert=true;
     }
@@ -12293,6 +12547,7 @@ const UMBRALProfile=(()=>{
     };document.addEventListener('keydown',d.key,true);h.focus();
   }
   function aC(){
+    _profSfx('tap');
     const bl=r[g.active];if(bl&&!E(bl.id)){
       notifyToast('Completa este bloque para continuar.',false);const missing=bl.layer==='B'?l.find(x=>x.b===bl.id&&!Object.prototype.hasOwnProperty.call(g.situational,x.id)):j.find(x=>x.b===bl.id&&!Object.prototype.hasOwnProperty.call(g.responses,x.id));if(missing){
         const mIdx=orderedBlockItems(bl).findIndex(x=>x.id===missing.id);if(mIdx>=0){g.itemIdx=mIdx;z();}
@@ -12312,6 +12567,7 @@ const UMBRALProfile=(()=>{
     return T();
   }
   function aD(){
+    _profSfx('tap');
     if(g.active>0){
       g.active--;g.itemIdx=0;g.blockActivatedAt=D();g.lastAnswerAt=null;z();const sc=document.getElementById('profile-standalone');if(sc)sc.scrollTop=0;document.getElementById('profile-box')?.focus({
         preventScroll:true
@@ -12319,6 +12575,7 @@ const UMBRALProfile=(()=>{
     }
   }
   function aG(){
+    _profSfx('tap');
     g.generated=false;g.partialGenerated=false;g.blockActivatedAt=D();g.lastAnswerAt=null;H();z();return true;
   }
   function M(){
@@ -17397,45 +17654,20 @@ function v11StopPrologueAudio(){
     try{ v.osc.stop(); }
     catch(_){}
     try{
-      v.osc.disconnect();v.gain.disconnect();
+      v.osc.disconnect();if(v.lp)v.lp.disconnect();v.gain.disconnect();
     } catch(_){
     }
   });
   V11Prologue.voices.clear();
+  if(typeof SoundEngine==='object'&&typeof SoundEngine.stopAll==='function')SoundEngine.stopAll();
 }
 
-// [FN] v11PlayCharBlip(): Rutina principal de play char blip
 function v11PlayCharBlip(cfg,isLineEnd,charIdx,lineIdx){
+  /* s4c-recipe-BACBBBB */
   if(!cfg||cfg.audio===false)return;
-  if(typeof SoundEngine!=='undefined'&&SoundEngine&&SoundEngine.enabled===false)return;
-  const ac=v11EnsurePrologueAudio();
-  if(!ac)return;
-  try{
-    const now=ac.currentTime;
-    const osc=ac.createOscillator();
-    const gain=ac.createGain();
-    osc.type='square';
-    const jitter=(((charIdx*37+lineIdx*19)%141)-70);
-    const freq=isLineEnd?cfg.endHz:(cfg.charHz+jitter);
-    osc.frequency.setValueAtTime(freq,now);
-    gain.gain.setValueAtTime(0.0001,now);
-    gain.gain.linearRampToValueAtTime(isLineEnd?0.036:0.024,now+0.003);
-    gain.gain.exponentialRampToValueAtTime(0.0001,now+(isLineEnd?0.06:0.024));
-    osc.connect(gain);
-    gain.connect(ac.destination);
-    const entry={ osc,gain };
-    V11Prologue.voices.add(entry);
-    osc.onended=()=>{
-      V11Prologue.voices.delete(entry);
-      try{
-        osc.disconnect();
-        gain.disconnect();
-      } catch(_){
-      }
-    };
-    osc.start(now);
-    osc.stop(now+(isLineEnd?0.065:0.026));
-  } catch(_){
+  if(typeof SoundEngine!=='object'||!SoundEngine||SoundEngine.enabled===false)return;
+  if(typeof SoundEngine.typeHammer==='function'){
+    SoundEngine.typeHammer(charIdx+lineIdx*7,isLineEnd,V11Prologue.scenarioId||'muthur6',cfg.charHz||1240);
   }
 }
 
@@ -17445,18 +17677,36 @@ function v11ClearPrologueTimer(){
     V11Prologue.timerId=null;
   }
   V11Prologue.runId++;
+  document.querySelectorAll('#v11-prologue-overlay .v11-term-line').forEach(el=>el.classList.remove('is-sweeping-rtl'));
   v11StopPrologueAudio();
 }
 
-function v11PlacePrologueCursor(idx){
+function v11PlacePrologueCursor(idx,hotActive=false){
   document.querySelectorAll('#v11-prologue-overlay .v11-cursor').forEach(el=>el.remove());
   const host=document.getElementById('v11-prologue-line-'+idx);
   if(host){
     const c=document.createElement('span');
-    c.className='v11-cursor';
+    c.className='v11-cursor'+(hotActive?' is-hot':'');
     c.setAttribute('aria-hidden','true');
     host.appendChild(c);
   }
+}
+
+// [FN] v11RenderHotLineText(): Renderiza la vista de hot line text
+function v11RenderHotLineText(span,fullStr,charCount,keepHot){
+  if(!span)return;
+  const sub=fullStr.slice(0,charCount);
+  if(!keepHot||!sub.length){
+    span.textContent=sub;
+    return;
+  }
+  const cooled=sub.slice(0,-1),hot=sub.slice(-1);
+  span.textContent='';
+  if(cooled)span.appendChild(document.createTextNode(cooled));
+  const hotEl=document.createElement('span');
+  hotEl.className='v11-hot-char';
+  hotEl.textContent=hot;
+  span.appendChild(hotEl);
 }
 
 // [FN] v11StartPrologueSequence(): Inicia el flujo de prólogo sequence
@@ -17464,43 +17714,70 @@ function v11StartPrologueSequence(sid,forceAnimate=false){
   const cfg=PROLOGUE_CONFIG[sid];
   if(!cfg)return;
   v11ClearPrologueTimer();
-  if(document.documentElement.dataset.userReduceMotion==='true'&&!forceAnimate){
+  const isCorp=typeof SoundEngine==='object'&&typeof SoundEngine.isCorpProfile==='function'?SoundEngine.isCorpProfile(sid):false;
+  const reduced=document.documentElement.dataset.userReduceMotion==='true'&&!forceAnimate;
+  if(reduced){
     cfg.lines.forEach((ln,i)=>{
       const span=document.querySelector('#v11-prologue-line-'+i+' .txt');
       if(span)span.textContent=ln;
     });
-    v11PlacePrologueCursor(cfg.lines.length-1);
+    v11PlacePrologueCursor(cfg.lines.length-1,false);
     return;
   }
   const runId=V11Prologue.runId;
   cfg.lines.forEach((_,i)=>{
+    const lineEl=document.getElementById('v11-prologue-line-'+i);
+    if(lineEl)lineEl.classList.remove('is-sweeping-rtl');
     const span=document.querySelector('#v11-prologue-line-'+i+' .txt');
     if(span)span.textContent='';
   });
   let lineIdx=0;
   let charIdx=0;
+  let lineSwept=false;
+  const sweepMs=isCorp?260:360;
+  /* s4e-muthur-1979-beep */
+  const baseCharMs=isCorp?28:36;
   function step(){
     if(!V11Prologue.active||V11Prologue.runId!==runId)return;
     if(lineIdx>=cfg.lines.length){
-      v11PlacePrologueCursor(cfg.lines.length-1);
+      v11PlacePrologueCursor(cfg.lines.length-1,false);
       V11Prologue.timerId=null;
       return;
     }
-    const target=cfg.lines[lineIdx];
+    const lineEl=document.getElementById('v11-prologue-line-'+lineIdx);
     const span=document.querySelector('#v11-prologue-line-'+lineIdx+' .txt');
-    v11PlacePrologueCursor(lineIdx);
+    if(!lineSwept){
+      lineSwept=true;
+      document.querySelectorAll('#v11-prologue-overlay .v11-cursor').forEach(el=>el.remove());
+      if(lineEl){
+        lineEl.style.setProperty('--v13-sweep-ms',sweepMs+'ms');
+        lineEl.classList.remove('is-sweeping-rtl');
+        void lineEl.offsetWidth;
+        lineEl.classList.add('is-sweeping-rtl');
+      }
+      V11Prologue.timerId=setTimeout(()=>{
+        if(lineEl)lineEl.classList.remove('is-sweeping-rtl');
+        step();
+      },sweepMs+24);
+      return;
+    }
+    const target=cfg.lines[lineIdx];
     if(charIdx<target.length){
       const curPos=charIdx;
       const ch=target[charIdx++];
-      if(span)span.textContent+=ch;
+      v11RenderHotLineText(span,target,charIdx,true);
+      v11PlacePrologueCursor(lineIdx,true);
       if(ch!==' ')v11PlayCharBlip(cfg,false,curPos,lineIdx);
-      const delay=ch==='.'?260:ch===','?120:34;
+      const delay=ch==='.'?(isCorp?185:230):ch===','?(isCorp?85:105):baseCharMs;
       V11Prologue.timerId=setTimeout(step,delay);
     } else{
+      v11RenderHotLineText(span,target,target.length,false);
+      v11PlacePrologueCursor(lineIdx,false);
       v11PlayCharBlip(cfg,true,charIdx,lineIdx);
       lineIdx++;
       charIdx=0;
-      V11Prologue.timerId=setTimeout(step,460);
+      lineSwept=false;
+      V11Prologue.timerId=setTimeout(step,isCorp?310:390);
     }
   }
   V11Prologue.timerId=setTimeout(step,60);
@@ -20405,7 +20682,7 @@ html:not(.doc-light) :is(#dual-standalone,#cohort-compare-view) .cm-toolbar{back
 }
 /* EOF */
 
-/* === UMBRAL v13: Avatares Tacticos CRT Vectoriales (5M + 6H + Androide + Sistemas) === */
+/* === UMBRAL v13: Avatares Tacticos CRT Vectoriales + 11 Sistemas CAD 160x160 === */
 .vc-avatar,#mail-reader .vc-avatar{width:68px;height:68px;min-width:68px;flex-shrink:0;padding:0;overflow:hidden;border-radius:8px;border:1px solid var(--v13-ui-border,rgba(56,189,248,.42));background:#060c18;box-shadow:inset 0 0 14px rgba(0,0,0,.78),0 0 10px var(--v13-ui-accent-soft,rgba(56,189,248,.14))}
 .vc-avatar .v13-avatar-svg{--av-ink:var(--v13-ui-accent,#38bdf8);width:100%;height:100%;display:block;opacity:1;stroke:var(--av-ink);stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;fill:none}
 .vc-avatar .v13-avatar-svg.is-portrait{stroke-width:1.95}
@@ -20417,21 +20694,41 @@ html:not(.doc-light) :is(#dual-standalone,#cohort-compare-view) .cm-toolbar{back
 .v13-avatar-svg .av-hud-border{stroke:var(--av-ink);stroke-width:1.3;opacity:.34}
 .v13-avatar-svg .av-hud-corner{stroke:var(--av-ink);stroke-width:1.8;opacity:.82}
 .v13-avatar-svg .av-hud-telemetry{stroke:var(--av-ink);stroke-width:1.3;opacity:.45}
-.v13-avatar-svg .av-fill-accent{fill:var(--av-ink)}
-.v13-avatar-svg.is-portrait .av-portrait-lines{filter:drop-shadow(0 0 2.2px color-mix(in srgb,var(--av-ink) 45%,transparent))}
+.v13-avatar-svg .av-sys-main{stroke:var(--av-ink);stroke-width:2.1;fill:none}
+.v13-avatar-svg .av-sys-fine{stroke:var(--av-ink);stroke-width:1.15;opacity:.62;fill:none}
+.v13-avatar-svg .av-fill-accent{fill:var(--av-ink);stroke:none}
+.v13-avatar-svg.is-portrait .av-portrait-lines,.v13-avatar-svg.is-sys-cad .av-sys-group{filter:drop-shadow(0 0 2.1px color-mix(in srgb,var(--av-ink) 42%,transparent))}
 .v13-avatar-svg.is-urgent .av-hud-corner{animation:v13-sys-pulse 1.6s ease-in-out infinite}
 .v13-avatar-svg .av-pulse{animation:v13-sys-pulse 2.2s ease-in-out infinite}
 @keyframes v13-sys-pulse{0%,100%{opacity:1}50%{opacity:.42}}
-.syn-card-with-av{display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px;align-items:center}
-.syn-card-with-av .syn-avatar{width:60px;height:60px;min-width:60px}
+.syn-card-with-av{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center}
+.syn-card-with-av .syn-avatar{width:64px;height:64px;min-width:64px}
 .syn-card-with-av .syn-copy{display:grid;gap:3px;min-width:0}
 .ping-av-mini{display:inline-flex;width:28px;height:28px;min-width:28px;border-radius:5px;overflow:hidden;border:1px solid rgba(255,170,0,.45);background:#070e1c;flex-shrink:0}
-.ping-av-mini .v13-avatar-svg{--av-ink:var(--warn-amber,#ffaa00);width:100%;height:100%;stroke:var(--av-ink);stroke-width:1.8;fill:none}
-.ping-av-mini .av-fill-accent{fill:var(--warn-amber,#ffaa00)}
-@media (max-width:839px){#mail-reader .vc-avatar{display:flex!important;width:48px;height:48px;min-width:48px}.vc-avatar .v13-avatar-svg.is-portrait{stroke-width:2.2}}
-@media (max-width:480px){.syn-card-with-av{grid-template-columns:46px minmax(0,1fr);gap:10px}.syn-card-with-av .syn-avatar{width:46px;height:46px;min-width:46px}}
+.ping-av-mini .v13-avatar-svg{--av-ink:var(--warn-amber,#ffaa00);width:100%;height:100%;stroke:var(--av-ink);stroke-width:5.2;fill:none}
+.ping-av-mini .v13-avatar-svg :is(.av-sys-fine,.av-hud-telemetry,.av-hud-border){display:none}
+.ping-av-mini .v13-avatar-svg .av-sys-main{stroke-width:6.2}
+.ping-av-mini .v13-avatar-svg .av-hud-corner{stroke-width:5.5}
+.ping-av-mini .v13-avatar-svg .av-sys-group{filter:none}
+.ping-av-mini .av-fill-accent{fill:var(--warn-amber,#ffaa00);stroke:none}
+
+/* === UMBRAL v13 U-02: Barra de confirmacion most-least sticky === */
+.ml-confirm-bar{position:sticky;bottom:0;z-index:20;background:var(--panel-bg,#0b1324);border-top:1px solid var(--v13-ui-border,rgba(56,189,248,.38));padding:10px 12px max(10px,env(safe-area-inset-bottom));margin-top:10px;box-shadow:0 -8px 20px rgba(0,0,0,.42)}
+@media (max-width:839px){#mail-reader .vc-avatar{display:flex!important;width:52px;height:52px;min-width:52px}.vc-avatar .v13-avatar-svg.is-portrait{stroke-width:2.2}.vc-avatar .v13-avatar-svg .av-sys-main{stroke-width:2.5}}
+@media (max-width:480px){.syn-card-with-av{grid-template-columns:48px minmax(0,1fr);gap:10px}.syn-card-with-av .syn-avatar{width:48px;height:48px;min-width:48px}}
 @media (prefers-reduced-motion:reduce){.v13-avatar-svg .av-pulse,.v13-avatar-svg.is-urgent .av-hud-corner{animation:none!important}}
 html[data-reduce-motion="true"] :is(.v13-avatar-svg .av-pulse,.v13-avatar-svg.is-urgent .av-hud-corner){animation:none!important}
+
+/* === UMBRAL v13: Haz CRT Alien (1979) - Flash RTL + Fosforo incandescente (v2 calibrado) === */
+.v11-term-line{position:relative;overflow:hidden;border-radius:2px;min-height:1.55em}
+.v11-term-line.is-sweeping-rtl::after{content:"";position:absolute;top:0;bottom:0;left:0;width:100%;pointer-events:none;will-change:transform,opacity;background:linear-gradient(90deg,transparent 0%,rgba(255,255,255,.95) 14%,#ffffff 19%,var(--crt-color,#8dff9e) 32%,color-mix(in srgb,var(--crt-color,#8dff9e) 42%,transparent) 58%,transparent 100%);filter:drop-shadow(0 0 10px var(--crt-glow,rgba(141,255,158,.8)));animation:v13-crt-rtl-sweep var(--v13-sweep-ms,360ms) cubic-bezier(.24,.08,.26,1) both}
+@keyframes v13-crt-rtl-sweep{0%{transform:translateX(86%);opacity:.85}14%{opacity:1}86%{opacity:.95}100%{transform:translateX(-96%);opacity:0}}
+.v11-hot-char{color:#ffffff!important;text-shadow:0 0 6px #ffffff,0 0 14px #ffffff,0 0 24px var(--crt-color,#8dff9e)!important;filter:brightness(1.35)}
+.v11-cursor.is-hot{background:#ffffff!important;box-shadow:0 0 8px #ffffff,0 0 18px var(--crt-color,#8dff9e),0 0 28px var(--crt-glow,rgba(141,255,158,.85))!important;animation:none!important;opacity:1!important}
+#mail-reader .mail-body-card{animation:v13-mail-scan-in 135ms cubic-bezier(.2,0,0,1) both}
+@keyframes v13-mail-scan-in{from{opacity:.72;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){#mail-reader .mail-body-card{animation:none!important}}
+html[data-reduce-motion="true"] #mail-reader .mail-body-card{animation:none!important}
 
 /* === UMBRAL v13: Tema claro Cyber-Pastel === */
 html.doc-light{color-scheme:light;--ref-slate-950:#d5dde9;--ref-slate-900:#e1e7f0;--ref-slate-850:#eaf0f6;--ref-slate-800:#f3f6fa;--ref-slate-750:#d5dde9;--ref-ink-hi:#111827;--ref-ink-mid:#334155;--ref-ink-low:#475569;--bg-void:#e1e7f0;--bg-panel:#eaf0f6;--bg-card:#f3f6fa;--bg-elevated:#d5dde9;--accent-blue:#075985;--alert-red:#be123c;--warn-amber:#8a4b00;--ok-green:#15733a;--text-primary:#111827;--text-secondary:#334155;--text-muted:#475569;--border:#c4cfde;--v11-cyan:#075985;--v11-cyan-glow:#0ea5e9;--v11-magenta:#86198f;--v11-magenta-glow:#d946ef;--sys-on-primary:#f3f6fa;--sys-secondary:#075985;--sys-on-secondary:#f3f6fa;--sys-secondary-container:#d2f0fe;--sys-on-secondary-container:#084066;--sys-secondary-border:#38bdf8;--sys-tertiary:#86198f;--sys-on-tertiary:#f3f6fa;--sys-tertiary-container:#f8d8fe;--sys-on-tertiary-container:#4a044e;--sys-outline:#8c9bb0;--sys-outline-variant:#c4cfde;--sys-ok:#15733a;--sys-warn:#8a4b00;--sys-err:#be123c;--sys-chrome-bg:#eaf0f6;--sys-chrome-bg-2:#e1e7f0;--sys-canvas-bg:#e1e7f0;--sys-card-solid:#f3f6fa;--sys-card-solid-2:#eaf0f6;--sys-svg-grid:#c4cfde;--sys-svg-node:#f3f6fa;--sys-svg-node-alt:#eaf0f6}
@@ -20549,8 +20846,8 @@ html.doc-light .chat-ping .ping-bar-fill{background:#d97706!important}
 html.doc-light .chat-ping .ping-btn{background:#fffbeb!important;border:1px solid #d97706!important;color:#111827!important}
 html.doc-light .chat-ping .ping-btn:is(:hover,:focus-visible){background:#fde68a!important;border-color:#b45309!important;color:#451a03!important}
 
-/* === UMBRAL v13: Avatares Vectoriales en Tema Claro Cyber-Pastel === */
-html.doc-light .vc-avatar,html.doc-light #mail-reader .vc-avatar{background:#e4ecf7!important;border-color:var(--lb,#0284c7)!important;box-shadow:none!important}
+/* === UMBRAL v13: Avatares Vectoriales + Sistemas CAD en Tema Claro Cyber-Pastel === */
+html.doc-light .vc-avatar,html.doc-light #mail-reader .vc-avatar{background:#e4ecf7!important;border-color:var(--lb,#526277)!important;box-shadow:none!important}
 html.doc-light .v13-avatar-svg{--av-ink:var(--lf,#084066);stroke:var(--av-ink)!important}
 html.doc-light .v13-avatar-svg.av-tone-0{--av-ink:#0369a1}
 html.doc-light .v13-avatar-svg.av-tone-1{--av-ink:#15803d}
@@ -20559,12 +20856,50 @@ html.doc-light .v13-avatar-svg.av-tone-3{--av-ink:#c2410c}
 html.doc-light .v13-avatar-svg .av-crt-bg{fill:#e8f0fa!important}
 html.doc-light .v13-avatar-svg .av-hud-border{stroke:var(--av-ink)!important;opacity:.32}
 html.doc-light .v13-avatar-svg .av-hud-corner{stroke:var(--av-ink)!important;opacity:.85}
-html.doc-light .v13-avatar-svg .av-fill-accent{fill:var(--av-ink)!important}
-html.doc-light .v13-avatar-svg.is-portrait .av-portrait-lines{filter:none!important}
+html.doc-light .v13-avatar-svg .av-sys-main{stroke:var(--av-ink)!important;stroke-width:2.2}
+html.doc-light .v13-avatar-svg .av-sys-fine{stroke:var(--av-ink)!important;stroke-width:1.25;opacity:.58}
+html.doc-light .v13-avatar-svg .av-fill-accent{fill:var(--av-ink)!important;stroke:none!important}
+html.doc-light .v13-avatar-svg.is-portrait .av-portrait-lines,html.doc-light .v13-avatar-svg.is-sys-cad .av-sys-group{filter:none!important}
 html.doc-light .ping-av-mini{background:#fffbeb!important;border-color:#b45309!important}
 html.doc-light .ping-av-mini .v13-avatar-svg{--av-ink:#78350f;stroke:#78350f!important}
 html.doc-light .ping-av-mini .av-crt-bg{fill:#fef3c7!important}
-html.doc-light .ping-av-mini .av-fill-accent{fill:#b45309!important}
+html.doc-light .ping-av-mini .av-fill-accent{fill:#b45309!important;stroke:none!important}
+
+/* === UMBRAL v13 U-01: Contraste de widgets oscuros en html.doc-light === */
+html.doc-light .pert-node{background:#e8f0fa!important;border-color:#475569!important;color:#0f172a!important;fill:#e8f0fa!important;stroke:#334155!important}
+html.doc-light .pert-edge{stroke:#475569!important}
+html.doc-light .pert-edge.sel{stroke:#0369a1!important}
+html.doc-light .pert-edge.crit{stroke:#b45309!important}
+html.doc-light .pert-edge.incident{stroke:#be123c!important}
+html.doc-light .pert-label{fill:#0f172a!important;color:#0f172a!important;stroke:none!important}
+html.doc-light :is(.subtimer-bar,.kpi-track){background:#d6e0ec!important;border:1px solid #64748b!important}
+html.doc-light :is(.nback-cell,button.nback-cell){background:#e4ecf7!important;border-color:#64748b!important;color:#0f172a!important}
+html.doc-light :is(.nback-cell.lit,button.nback-cell.lit){background:#fef3c7!important;border-color:#b45309!important;color:#451a03!important;box-shadow:0 0 0 2px rgba(180,83,9,.32)!important}
+html.doc-light :is(.nback-cell.picked,button.nback-cell.picked){background:#dcfce7!important;border-color:#15803d!important;color:#14532d!important}
+html.doc-light button.nback-cell[aria-disabled="true"]:not(.lit){background:#eef2f7!important;border-color:#94a3b8!important;color:#475569!important}
+html.doc-light :is(.serial-row,button.serial-row){background:#eaf0f6!important;border-color:#64748b!important;color:#0f172a!important}
+html.doc-light :is(.serial-row.flagged,button.serial-row.flagged){background:#fee2e2!important;border-color:#be123c!important;color:#881337!important}
+html.doc-light :is(.route-node,button.route-node){background:#e4ecf7!important;border-color:#64748b!important;color:#0f172a!important}
+html.doc-light .route-node.emp{background:#f3f6fa!important;border-color:#64748b!important;color:#334155!important}
+html.doc-light :is(.route-node.step,button.route-node.step){background:#dbeafe!important;border-color:#0369a1!important;color:#0c4a6e!important}
+html.doc-light .route-node.goal{background:#dcfce7!important;border-color:#15803d!important;color:#14532d!important}
+html.doc-light .toast{background:#f3f6fa!important;border:1px solid #475569!important;border-left:4px solid var(--la,#0369a1)!important;color:#0f172a!important;box-shadow:0 12px 28px rgba(15,23,42,.18)!important}
+html.doc-light :is(button.nback-cell,button.serial-row,button.route-node):focus-visible{outline:2px solid var(--la,#0369a1)!important;outline-offset:2px!important}
+
+/* === UMBRAL v13 U-02: ml-confirm-bar sticky en Cyber-Pastel === */
+html.doc-light .ml-confirm-bar{background:#f3f6fa!important;border-top:1px solid #475569!important;color:#0f172a!important;box-shadow:0 -6px 16px rgba(15,23,42,.12)!important}
+html.doc-light .ml-confirm-bar .btn-finish:disabled{background:#cbd5e1!important;border-color:#64748b!important;color:#334155!important;opacity:1!important}
+
+/* === UMBRAL v13 U-03: Bordes WCAG 1.4.11 (>=3.0:1) y select #dfe7f2 === */
+html.doc-light body{--v13-border:#526277;--lb:var(--v13-border,#526277)}
+html.doc-light :is(select,.wbs-select){background:#dfe7f2!important;border-color:#64748b!important;color:#0f172a!important}
+html.doc-light :is(input:not([type="checkbox"]):not([type="radio"]),textarea){background:#f3f6fa!important;border-color:#64748b!important;color:#0f172a!important}
+html.doc-light :is(.hud-btn,.btn-ghost,.opt-card,.ml-btn,.rw-res-btn,.v12-adv-turn-btn,.v11-gantt-pick):not([aria-pressed="true"]):not(.is-active){border-color:#64748b!important}
+
+/* === UMBRAL v13: Haz CRT y fosforo en Tema Claro Cyber-Pastel (v2 calibrado) === */
+html.doc-light .v11-term-line.is-sweeping-rtl::after{background:linear-gradient(90deg,transparent 0%,#0369a1 14%,var(--la,#0369a1) 24%,rgba(14,165,233,.48) 48%,transparent 100%)!important;filter:none!important;opacity:.45}
+html.doc-light .v11-hot-char{color:var(--la,#0369a1)!important;text-shadow:0 0 8px rgba(14,165,233,.45)!important;font-weight:800;filter:none!important}
+html.doc-light .v11-cursor.is-hot{background:var(--la,#0369a1)!important;box-shadow:0 0 8px rgba(14,165,233,.45)!important}
 @media (max-width:599px){html.doc-light .nav-rail{background:#eaf0f6!important;border-top:1px solid #c4cfde!important}}
 @media print{html.doc-light,html.doc-light body{background:#fff!important;background-image:none!important;color:#111!important}html.doc-light :is(#print-report,#profile-print-report,#dual-print-report),html.doc-light :is(#print-report,#profile-print-report,#dual-print-report) *{background:transparent!important;color:#111!important;box-shadow:none!important;text-shadow:none!important}}
 </style>

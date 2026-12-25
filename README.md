@@ -8,82 +8,73 @@
 # UMBRAL
 ¿Que es UMBRAL?
 
-UMBRAL es una herramienta de perfilado profesional y humano gamificado con juegos para medir el desempeño en la dirección y gestión de proyectos cada sector.
+UMBRAL es un simulador de dirección y gestión de proyectos que evalúa la toma de decisiones bajo presión, información incompleta, recursos limitados y restricciones normativas.
 
-El monolito presenta proyectos en los que el participante debe decidir con información incompleta, recursos limitados y responsabilidades concretas. La versión 10 y posteriores enlazan el cuestionario de perfil, una muestra de trabajo en BID-1 y una ficha de entrevista que identifica qué se observó y qué queda por comprobar.
+Combina un cuestionario psicométrico, doce escenarios sectoriales interactivos y una vista de contraste que cruza lo declarado con lo observado en la simulación para preparar entrevistas estructuradas.
 
-La aplicación funciona en un único fichero HTML, sin instalación ni servidor. Está destinada a formación, demostración, pruebas y revisión del diseño de la evaluación. No está validada para tomar decisiones de contratación, diagnosticar rasgos psicológicos ni clasificar personas de forma automática.
+La aplicación se distribuye en un único archivo HTML autocontenido (por debajo de 2 MB), sin instalación, sin dependencias externas y con ejecución 100 % local en el navegador. Está diseñada para formación, demostración y evaluación experimental del instrumento. **No está validada** para tomar decisiones automáticas de contratación, diagnosticar rasgos psicológicos ni clasificar personas.
 
-# Guía rápida
+---
 
-Descarga index.html y ábrelo como archivo local en el navegador o accede directamente a la url https://mhg778.github.io/umbral/ . No uses la vista previa del repositorio o de un servicio de almacenamiento. Utiliza datos ficticios para explorar el prototipo.
+## Inicio rápido
 
-Para practicar, elige un escenario en el portal. Selecciona la modalidad temporal antes de empezar. Si aparece «Calentamiento guiado», puedes familiarizarte con los controles sin afectar a la puntuación.
+Abre la aplicación en [https://mhg778.github.io/umbral/](https://mhg778.github.io/umbral/) o descarga `index.html` y ábrelo directamente en el navegador . No utilices visores integrados de repositorios ni vistas previas en la nube. Usa datos ficticios para explorar el prototipo.
 
-Para recorrer el flujo completo, pulsa «Sesión completa de selección (30 min) · Cuestionario + BID-1». Completa el cuestionario y continúa a la licitación. Consulta la documentación, prioriza la bandeja y revisa el registro de riesgos antes de defender el cierre. El turno de BID-1 en este recorrido dura 20 minutos; la indicación del portal describe el recorrido conjunto.
+El portal se organiza en dos carriles:
 
-Al terminar, revisa el informe. Guarda el TXT o activa «Detalle técnico opcional para análisis» y habilita el JSON. Para obtener un PDF, abre el informe imprimible y usa «Guardar como PDF» en el diálogo del navegador. Si no se abre la pestaña, revisa el bloqueo de ventanas emergentes o utiliza el TXT.
+* **Modo Selección de Personal:** orienta la sesión con código de convocatoria, duración fija de **25 minutos**, retroalimentación silenciosa durante el turno y flujo completo (**Cuestionario psicométrico + BID-1**).
+* **Modo Entrenamiento:** permite elegir cualquiera de los 12 escenarios, seleccionar la duración en un desplegable (**20, 25, 40 o 50 minutos**), alternar variante narrativa (A/B) y consultar el historial local en **Progresión y métricas**.
 
-Para explorar la revisión sin completar una partida, abre «Ver demo ficha de entrevista (2 perfiles)». En «Comparativa de terna (JSON)» puedes cargar la demo o importar expedientes compatibles. Revisa el escenario, la modalidad temporal y la cobertura antes de comparar.
-Escenarios y portal
-# Escenario de Trabajo que propone
+Antes de iniciar el reloj puedes abrir la **Práctica previa** (un paso sin puntuación) y volver atrás para cambiar la estrategia inicial si lo necesitas. Durante la partida, el botón **Volver al portal** permite elegir entre seguir en la simulación (`Esc`), **Salir sin guardar** (descartando la partida) o **Salir y guardar** (conservando el avance local 24 horas).
 
-ASTER-7 Coordinar un programa tecnológico bajo presión operativa.
+Para revisar el funcionamiento sin jugar una partida completa, abre **Modo demo** (dos perfiles precargados) o carga entre dos y cinco archivos JSON en **Comparativa de candidatos**.
 
-GDP-5 Dirigir un proyecto con dependencias, recursos limitados y cambios de alcance.
+---
 
-LOGISER-3 Coordinar capacidad, ventanas de transporte y flujo logístico.
+## Catálogo de escenarios
 
-QUIRO-7 Mantener la continuidad hospitalaria durante una transición de sistemas.ENDER-11Priorizar la respuesta y la recuperación ante información cambiante.
+Los doce escenarios comparten estructura operativa —bandeja de comunicaciones con fichas de datos clave, documentación normativa, matriz de recursos, cronograma Gantt interactivo, escena operativa, dos crisis, cuatro retos técnicos y acta de cierre— adaptada a la casuística de cada sector y con dos ramas narrativas (A y B).
 
-GRID-10 Modernizar una red energética sin agotar su reserva operativa.
+| Código | Sector | Enfoque operativo |
+| :--- | :--- | :--- |
+| **BID-1** | Consultoría y licitaciones | Preparar y defender una oferta tecnológica con límites de autoridad, margen, plazo, mesa de riesgos y respuestas abiertas. |
+| **GDP-5** | Dirección de proyectos | Gobernar dependencias, recursos limitados y cambios de alcance en un consorcio con análisis PERT/CPM. |
+| **ASTER-7** | Defensa | Coordinar un programa crítico bajo plazos cerrados de embarque, control de calidad y seguridad industrial. |
+| **MUTHUR-6** | Sistemas sintéticos | Gobernar la automatización sin ceder la supervisión ni la responsabilidad humana. |
+| **LOGISER-3** | Logística | Gestionar la puesta en marcha de una plataforma de cadena de frío, capacidad y flujos WMS/TMS. |
+| **QUIRO-7** | Sanidad | Mantener la continuidad asistencial durante una transición clínica multicentro. |
+| **ENDER-11** | Ciberseguridad | Contener un incidente de identidad, preservar evidencias y dirigir la recuperación bajo presión. |
+| **GRID-10** | Energía | Modernizar una red eléctrica insular sin comprometer reservas operativas ni protecciones. |
+| **VAULT-8** | Banca | Ejecutar una escisión bancaria garantizando conciliación, segregación de funciones y resiliencia. |
+| **FORGE-2** | Industria | Industrializar una línea de producción sin trasladar defectos ni cuellos de botella. |
+| **HYDRO-4** | Infraestructura hídrica | Gestionar maniobras en una red de agua controlando presión, calidad y efectos aguas abajo. |
+| **APOLO-9** | Aeronáutica | Congelar y defender una configuración de aeronave con evidencias de integración y ensayo. |
 
-MUTHUR-6 Gobernar la automatización sin perder supervisión ni responsabilidad.VAULT-8Transformar servicios bancarios sin perder continuidad ni control.
+No compares directamente resultados obtenidos bajo modalidades temporales o escenarios distintos.
 
-FORGE-2 Industrializar un producto sin desplazar el problema a otro punto de la línea.
+---
 
-HYDRO-4 Gestionar intervenciones en una red hídrica y sus efectos aguas abajo.
+## Cuestionario, contraste y entrevistas
 
-APOLO-9 Defender una configuración aeronáutica con evidencias de integración y ensayo.
+* **Cuestionario psicométrico:** reúne 48 afirmaciones en escala 1–5 y 24 dilemas de elección forzada sobre seis competencias (*estructuración, rigor normativo, adaptación a la incertidumbre, regulación bajo presión, coordinación y límites con cliente*). En el flujo de selección oculta las puntuaciones al participante antes de pasar a la simulación.
+* **Contraste de resultados:** cruza las respuestas del cuestionario, los dilemas y la conducta observada en la simulación sin fusionar escalas ni convertir ausencias de oportunidad en ceros. Presenta un resumen ejecutivo, gráficos comparativos, una **Guía de entrevista** con tres preguntas sugeridas y valoración 1–4, y agrupa los indicadores técnicos (semilla, EVM, ritmo de lectura, trazabilidad) en un bloque desplegable.
+* **Comparativa de candidatos:** carga de dos a cinco exportaciones JSON en memoria local para revisarlas en paralelo, con **Modo ciego** e impresión A4. No ordena candidatos ni emite recomendaciones automáticas.
 
-BID-1 Preparar y defender una oferta tecnológica con límites de autoridad, coste y plazo.
+---
 
+## Informes, datos locales y privacidad
 
-El modo de selección corporativo deja a mano GDP-5, BID-1 y Perfil. El botón «Mostrar otros 10 escenarios sectoriales» recupera el resto del catálogo. CONTRAS3 es una herramienta de revisión, no una simulación adicional.
+* **Cierre y exportación:** al finalizar (completo o parcial) puedes consultar el resumen en pantalla, guardar el informe en **TXT**, imprimir o guardar en **PDF (A4)** y, dentro del bloque *Auditoría y datos técnicos (avanzado)*, habilitar la descarga del **JSON técnico** completo.
+* **Autoguardado:** la aplicación guarda el estado en `localStorage` del navegador durante 24 horas si el usuario elige *Salir y guardar* o cierra la sesión en curso. Si un guardado está dañado o corresponde a una versión incompatible, UMBRAL evita restaurarlo hasta que se descarte desde el portal.
+* **Privacidad y límites de seguridad:** UMBRAL no envía datos a servidores externos. Sin embargo, los archivos exportados contienen decisiones, tiempos y respuestas abiertas que pueden identificar a una persona; revísalos antes de compartirlos. Al ejecutarse como HTML local, las claves y reglas son inspeccionables en el código fuente: el prototipo no garantiza antifraude ni intento único. Los indicadores de ritmo (respuestas rápidas, pegado de texto o cambio de pestaña) son únicamente señales de contexto para la entrevista.
 
-Las simulaciones conservan la bandeja, la documentación, la planificación, los avisos, las crisis y el cierre según el escenario. ASTER-7 incluye la batería DELTA y GDP-5 trabaja dependencias y prioridades con PERT. 
-Las modalidades generales son estándar (25 minutos) y ampliada (50 minutos); el motor contempla también turnos de 20 y 40 minutos para selección. No compares directamente puntuaciones obtenidas bajo condiciones distintas.
+---
 
-# BID-1: licitación y defensa de propuesta
-BID-1 plantea un encargo de preventa en el que no basta con ajustar el precio: hay que justificar qué se ofrece, qué queda condicionado y quién puede comprometer a la organización. El escenario reúne seis documentos, veinte correos base, variantes causales, avisos, crisis, retos y dos respuestas abiertas. Algunas decisiones piden elegir la alternativa más adecuada y la menos adecuada; otras producen consecuencias que aparecen más adelante.
+## Accesibilidad, compilación y verificación
 
-El banco de riesgos permite registrar responsable, disparador, prevención y contingencia. También distingue la reserva de contingencia de la reserva de gestión y muestra la sensibilidad del coste a varios factores. Las respuestas abiertas permiten revisar cómo se defiende un compromiso, más allá de la opción marcada.
+La interfaz soporta navegación completa por teclado, selector de tamaño de texto (`Aa`), reducción de movimiento, **Modo oscuro** y **Modo claro de escritorio** con paridad geométrica y contraste verificado **WCAG 2.1 AA**.
 
-# Perfil y CONTRAS3
-
-El Perfil v4 combina 48 afirmaciones de autodescripción con 24 ejercicios situacionales de elección forzada. Organiza las respuestas en seis dimensiones: estructuración, rigor, adaptación, regulación bajo presión, coordinación y límites de autoridad. Incluye comprobaciones de consistencia y señales de calidad de respuesta. El flujo de selección no muestra las puntuaciones del Perfil al participante antes de pasar a la simulación.
-
-CONTRAS3 3.0 compara la autodescripción y las prioridades declaradas con las decisiones observadas. Distingue falta de respuesta, falta de oportunidad, evidencia insuficiente y evidencia observada. No convierte la ausencia de datos en un cero. La comparación bajo presión describe el comportamiento de la sesión; no permite atribuir un rasgo estable a la persona.
-Entrevista y comparativa
-
-La ficha de entrevista propone preguntas a partir de convergencias y discrepancias. Identifica de dónde sale cada pregunta, ofrece una escala de valoración con cuatro descripciones, admite notas e indica qué no se pudo observar. El revisor puede orientar la ficha a PMO regulado o Defensa, gestión ágil de entrega o preventa tecnológica. La ficha se puede abrir en formato imprimible A4.
-
-La comparativa de terna admite entre dos y cinco expedientes. Los presenta en paralelo, admite modo ciego y ofrece una salida imprimible. No ordena personas ni recomienda contrataciones. El modo ciego reduce la información visible en la revisión; no garantiza el anonimato. Las dos fichas de demostración permiten comprobar el funcionamiento sin usar datos de personas reales.
-Resultados, recuperación y datos locales
-
-El informe separa los indicadores operativos del alcance de la evidencia. Puedes cerrar una partida parcial y conservar las respuestas disponibles; el informe señala las unidades pendientes y no presenta una puntuación global cuando no corresponde. La exportación técnica recoge versión, escenario, condiciones temporales, semilla y datos de la sesión. La semilla ayuda a revisar las condiciones de partida, pero no sustituye la traza de las decisiones.
-
-El autoguardado utiliza el almacenamiento local del navegador. Abre el mismo archivo con el mismo perfil y pulsa «Continuar sesión» si aparece en el portal. El plazo de recuperación es de 24 horas. Si el guardado está dañado, ha caducado o no contiene lo necesario para restaurar una actividad, UMBRAL puede impedir que se continúe y conservar los datos hasta que el usuario los descarte. No presupongas que una copia renombrada, otro navegador o un guardado de una versión anterior recuperarán la sesión.
-
-La comparativa lee los JSON en memoria local. La aplicación no envía los resultados a un servidor de evaluación. Revisa los archivos antes de compartirlos: pueden contener texto libre, decisiones, tiempos y otros datos que permitan reconocer a una persona. Los avisos de pegado, cambio de pestaña o respuesta rápida son información de contexto, no pruebas de engaño.
-
-# Controles y mantenimiento
-
-Usa los controles de pausa, teclado, lectura y movimiento reducido cuando proceda. Atiende también a la señal visual de los avisos si no puedes utilizar audio. Antes de una demostración, comprueba la interfaz, los avisos y la impresión en el navegador que vayas a utilizar.
-
-El HTML incluye comprobaciones internas del registro de escenarios, de CONTRAS3 y de reglas editoriales. Complementan las pruebas de recorrido; no certifican que todos los guardados sean compatibles, que todas las salidas nativas de impresión funcionen ni que las puntuaciones sean válidas para selección.
-
-El archivo documentado es index.html. La etiqueta de producto es v10, aunque este ejemplar conserva RC como versión interna. Para identificar una incidencia o vincular un resultado con su origen, registra también el nombre exacto del archivo y, cuando puedas, su huella SHA-256.
+El entregable final (`dist/UMBRAL_v13.html`, publicado como `index.html`) tiene un peso inferor a 2mb para poder adjuntarse a cualquier email sin problemas, por antiguo que sean los servidores, como artefacto encapsulado monolítico.
 
 # Contribución
 
